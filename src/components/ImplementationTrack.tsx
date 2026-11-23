@@ -193,32 +193,30 @@ export const ImplementationTrack: React.FC<ImplementationTrackProps> = ({
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight">
-            Transitioning from Policy Design to Production Without Breaking Deployed Services
+            Rolling Out Governance Rules Without Service Disruption
           </h1>
 
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-            A practical, non-breaking engineering roadmap taking an institution from blank policy definitions
-            to automated service admission controls and airlock enforcement. Combines a granular <strong>16-week sprint schedule</strong>,
-            staged <strong>non-breaking rollout modes (Evaluate-Only &rarr; Shadow &rarr; Canary &rarr; Active)</strong>, and an accountable <strong>Decision Register (D-001 &ndash; D-009)</strong>.
+            This operational roadmap guides an organisation from initial policy definitions to automated workspace admission controls and airlock checks without interrupting active services. It combines a <strong>16-week delivery schedule</strong>, staged <strong>non-breaking rollout modes (Evaluate-Only, Shadow, Canary, and Active)</strong>, and an accountable <strong>Architecture Decision Register (D-001 to D-009)</strong>.
           </p>
 
           {/* Clarity Callout: Playbook vs Implementation Track */}
           <div className="p-5 rounded-xl bg-slate-950/90 border border-cyan-800/60 text-sm space-y-3">
             <div className="flex items-center gap-2 text-cyan-300 font-bold">
               <Sparkles className="w-4 h-4 text-cyan-400" />
-              <span>How the Playbook &amp; Implementation Track Work Together (Without Duplication)</span>
+              <span>How the Playbook and the Rollout Roadmap Work Together</span>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch text-slate-300 pt-1">
               <div className="h-full p-4 rounded-lg bg-slate-900 border border-slate-800 space-y-1.5">
-                <span className="font-bold text-cyan-300 block">The Playbook (The Rules &amp; Rationale)</span>
+                <span className="font-bold text-cyan-300 block">The Policy-as-Code Playbook (The Rules and Rationale)</span>
                 <p className="text-slate-300 text-sm leading-relaxed">
-                  Your conceptual curriculum and governance standard. Explains <em>why</em> rules exist (Five Safes, Caldicott Principles, statutory roots, and semantic graph modelling). Designed for IG Leads, Caldicott Guardians, and architects to align on definitions.
+                  The Playbook serves as your conceptual curriculum and governance standard. It explains <em>why</em> rules exist across the Five Safes, Caldicott Principles, statutory duties, and semantic modelling so Information Governance Leads, Caldicott Guardians, and architects share common definitions.
                 </p>
               </div>
               <div className="h-full p-4 rounded-lg bg-slate-900 border border-slate-800 space-y-1.5">
-                <span className="font-bold text-teal-300 block">The Implementation Track (The Technical Delivery)</span>
+                <span className="font-bold text-teal-300 block">This Rollout Roadmap (The Safe Technical Delivery)</span>
                 <p className="text-slate-300 text-sm leading-relaxed">
-                  Your operational delivery track. Explains <em>how</em> to safely introduce policy-as-code into running hospital clusters without outages. Provides the GitOps tree, decision sign-offs, canary stages, and verified rollback runbooks.
+                  This track focuses on operational delivery. It explains <em>how</em> to introduce Policy-as-Code safely into live clinical clusters without outages, providing repository layouts, decision sign-offs, staged deployment phases, and verified rollback procedures.
                 </p>
               </div>
             </div>

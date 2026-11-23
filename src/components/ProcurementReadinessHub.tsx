@@ -1102,10 +1102,10 @@ In my opinion, the residual clinical risks associated with the deployment and op
                   <span>Phase 10 · Enterprise Procurement &amp; Trust Preparation (Exploratory Baseline)</span>
                 </div>
                 <h1 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-                  NHS &amp; Public Sector Procurement Readiness Hub
+                  NHS &amp; Public Sector Procurement Readiness Checklist
                 </h1>
                 <p className="text-sm sm:text-base text-slate-200 leading-relaxed">
-                  Working starter baseline and illustrative compliance mapping against <strong>SATRE 2.0 (5 Pillars incl. Federation)</strong>, <strong>EU EHDS (Regulation (EU) 2025/327)</strong>, <strong>NHS DSPT 2024/25</strong>, <strong>ISO/IEC 27001:2022</strong>, and <strong>DCB0129 / MHRA Clinical Safety</strong> (work in progress). These reference patterns and sample contractual clauses are provided as starting templates and discussion baselines for your Trust or regional IG committee to adapt, scrutinise, and validate against local risk appetites.
+                  This workspace provides a starter compliance mapping against <strong>SATRE 2.0 (all five pillars including Federation)</strong>, <strong>Regulation (EU) 2025/327 on the European Health Data Space (EHDS)</strong>, the <strong>NHS Data Security and Protection Toolkit (DSPT)</strong>, <strong>ISO/IEC 27001:2022</strong>, and <strong>DCB0129 and MHRA Clinical Safety</strong> (work in progress). These reference patterns and sample contractual clauses serve as discussion baselines for your NHS Trust or regional Information Governance committee to adapt and validate against local risk appetites.
                 </p>
 
                 <div className="flex flex-wrap items-center gap-3 pt-2 text-xs">

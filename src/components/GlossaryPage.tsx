@@ -332,10 +332,10 @@ export const GlossaryPage: React.FC<GlossaryPageProps> = ({
               <span>Pillar 2 · Plain-English Definitions &amp; Graph 3 of 3 (Term Relationships)</span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
-              Governance &amp; Architecture Glossary
+              Plain-English Governance &amp; Technical Glossary
             </h1>
             <p className="text-slate-700 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
-              Plain-language definitions for the legal, ethical, statistical, and technical words used across safe research environments. Browse alphabetically below or switch to our Terminology Cluster Graph to see how terms connect.
+              This glossary explains the legal, ethical, statistical, and technical terms used across safe research environments in plain English. You can browse alphabetically below or switch to the Terminology Cluster Diagram to inspect how terms connect.
             </p>
             {onNavigateToResources && (
               <div className="pt-1">
@@ -343,7 +343,7 @@ export const GlossaryPage: React.FC<GlossaryPageProps> = ({
                   onClick={onNavigateToResources}
                   className="text-sm font-semibold text-[#005EB8] dark:text-sky-400 hover:underline inline-flex items-center gap-1.5 cursor-pointer"
                 >
-                  <span>Browse Further Resources &amp; Official Laws</span>
+                  <span>Browse Official UK &amp; EU Standards Library</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
               </div>

@@ -130,16 +130,16 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
               Streamlined Information Governance for Safe &amp; Secure Data Intelligence Environments
             </h1>
             <p className="text-base sm:text-lg text-slate-700 dark:text-slate-300 max-w-4xl mx-auto leading-relaxed">
-              Navigation of IG via semantic ontology, standardised evidence packs, clear, structured compliance reviews, and progress tracked and certificated learning.
+              This platform helps teams navigate Information Governance using structured rules, standardised evidence packs, transparent compliance reviews, and tracked learning assessments.
             </p>
             <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-4xl mx-auto leading-relaxed">
-              Designed for patients, public contributors, researchers, governance leads, and engineering teams—start with plain-English foundations, explore the step-by-step Playbook, or test live policy simulators below. A work in progress.{' '}
+              It is designed for patients, public contributors, researchers, governance leads, and engineering teams. You can begin with the plain-English foundations, read the step-by-step Policy-as-Code Playbook, or test interactive rule evaluators below. Please note that this resource is a work in progress, and{' '}
               <button
                 type="button"
                 onClick={() => setIsIssueModalOpen(true)}
                 className="font-semibold text-[#005EB8] dark:text-sky-400 hover:text-[#0c2340] dark:hover:text-sky-300 underline underline-offset-2 cursor-pointer transition-colors"
               >
-                Contributions welcome
+                contributions are welcome
               </button>
               .
             </p>
@@ -157,7 +157,7 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
                 }`}
               >
                 <Filter className="w-4 h-4" />
-                <span>All 4 Core Pillars</span>
+                <span>All Four Pillars</span>
               </button>
 
               <button
@@ -167,10 +167,10 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
                     ? 'bg-[#00A389] text-white shadow-xs font-bold'
                     : 'text-slate-700 dark:text-slate-300 hover:text-[#00A389] hover:bg-white/60 dark:hover:bg-slate-800'
                 }`}
-                title="Filter Overview to Foundations: Plain-English desk reference for Caldicott Guardians, IG Leads, Ethics Committees, researchers, and the public"
+                title="Show the plain-English governance route for Caldicott Guardians, IG Leads, Ethics Committees, researchers, and members of the public"
               >
                 <HeartHandshake className="w-4 h-4" />
-                <span>Foundations Lens</span>
+                <span>Plain-English Foundations</span>
               </button>
 
               <button
@@ -180,10 +180,10 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
                     ? 'bg-[#005EB8] text-white shadow-xs font-bold'
                     : 'text-slate-700 dark:text-slate-300 hover:text-[#005EB8] hover:bg-white/60 dark:hover:bg-slate-800'
                 }`}
-                title="Filter Overview to PaC Playbook: Ontology rules, OPA Rego sandboxes, enclaves, and manifests"
+                title="Show the technical engineering route covering policy rules, Open Policy Agent testing, and secure cloud enclaves"
               >
                 <Code2 className="w-4 h-4" />
-                <span>PaC Playbook Lens</span>
+                <span>Technical &amp; Policy-as-Code</span>
               </button>
             </div>
           </div>
@@ -196,7 +196,7 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
                 People First: Technology Assists Human Decisions (Caldicott Principle 8)
               </strong>
               <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
-                Automation helps check rules consistently, while accountable decisions remain firmly with Caldicott Guardians, Data Access Advisory Groups (DAAG), Research Ethics Committees (REC), and patient oversight panels.
+                Automated checks help review rules consistently, while accountable decisions remain firmly with Caldicott Guardians, Data Access Advisory Groups, Research Ethics Committees, and patient oversight panels.
               </p>
             </div>
           </div>
@@ -214,7 +214,7 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
               Start Where You Need
             </h2>
             <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-3xl mx-auto">
-              Pick any of the four pillars below, or switch the lens filter above to step through a Foundations or PaC Playbook pathway.
+              Choose any of the four pillars below, or select one of the pathways above to follow a Plain-English Foundations or Technical Policy-as-Code route.
             </p>
           </div>
 
@@ -226,10 +226,10 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
                   <Layers className="w-5 h-5" />
                 </div>
                 <h3 className="font-bold text-slate-900 dark:text-white text-base">
-                  1. Playbook &amp; Guides
+                  1. Playbook &amp; Implementation Guides
                 </h3>
                 <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                  Read the step-by-step Wavebound PaC Playbook, plan production rollout without breaking services, trace our Ontology Topology Graph, or inspect the Concepts Primer.
+                  Read the Wavebound Policy-as-Code Playbook, plan a safe rollout that avoids disrupting live services, trace how laws map to code, or browse visual concept summaries.
                 </p>
               </div>
               <div className="space-y-2 pt-3 border-t border-slate-100 dark:border-slate-800">
@@ -237,26 +237,26 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
                   onClick={() => onSelectTab('playbook')}
                   className="w-full py-2.5 px-3 rounded-lg bg-[#0F294A] hover:bg-[#005EB8] text-white font-semibold text-sm flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
                 >
-                  <span>Read PaC Playbook</span>
+                  <span>Read Policy-as-Code Playbook</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
                 <button
                   onClick={() => onSelectTab('implementation-track')}
                   className="w-full py-2 px-3 rounded-lg bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-750 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 text-xs sm:text-sm font-medium transition-colors cursor-pointer"
                 >
-                  Transitioning to Production &amp; Decisions
+                  Rolling Out Rules Without Disruption
                 </button>
                 <button
                   onClick={() => onSelectTab('graph')}
                   className="w-full py-2 px-3 rounded-lg bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-750 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 text-xs sm:text-sm font-medium transition-colors cursor-pointer"
                 >
-                  Explore Ontology Topology Graph
+                  Interactive Rule &amp; Legal Traceability Map
                 </button>
                 <button
                   onClick={() => onSelectTab('concepts')}
                   className="w-full py-2 px-3 rounded-lg bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-750 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 text-xs sm:text-sm font-medium transition-colors cursor-pointer"
                 >
-                  Concepts Visual Primer
+                  Visual Primer: Core Concepts
                 </button>
               </div>
             </div>
@@ -268,10 +268,10 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
                   <FileCheck2 className="w-5 h-5" />
                 </div>
                 <h3 className="font-bold text-slate-900 dark:text-white text-base">
-                  2. Evidence &amp; Resources
+                  2. Plain-English Guides &amp; Official Standards
                 </h3>
                 <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                  Open Foundations &amp; 10-Stage Schematic, preview Evidence Packs, explore the A–Z Glossary, or browse Further Resources (UK law, DSA, Statbarn, DataSHIELD, RO-Crate, EHDS).
+                  Read the plain-English governance reference, preview a sample evidence pack, look up unfamiliar terms in the glossary, or explore official UK and European legal sources.
                 </p>
               </div>
               <div className="space-y-2 pt-3 border-t border-slate-100 dark:border-slate-800">
@@ -279,26 +279,26 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
                   onClick={() => onSelectTab('governance-atlas')}
                   className="w-full py-2.5 px-3 rounded-lg bg-[#005EB8] hover:bg-[#0c2340] text-white font-semibold text-sm flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
                 >
-                  <span>Open Foundations &amp; Schematic</span>
+                  <span>Open Plain-English Foundations</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
                 <button
                   onClick={() => setIsEvidenceModalOpen(true)}
                   className="w-full py-2 px-3 rounded-lg bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-750 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 text-xs sm:text-sm font-medium transition-colors cursor-pointer"
                 >
-                  Preview Standardised Evidence Pack
+                  Preview a Sample Evidence Pack
                 </button>
                 <button
                   onClick={() => onSelectTab('glossary')}
                   className="w-full py-2 px-3 rounded-lg bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-750 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 text-xs sm:text-sm font-medium transition-colors cursor-pointer"
                 >
-                  Governance &amp; Architecture Glossary
+                  Governance &amp; Technical Glossary
                 </button>
                 <button
                   onClick={() => onSelectTab('resources')}
                   className="w-full py-2 px-3 rounded-lg bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-750 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 text-xs sm:text-sm font-medium transition-colors cursor-pointer"
                 >
-                  Browse Further Resources
+                  Official UK &amp; EU Standards Library
                 </button>
               </div>
             </div>
@@ -310,10 +310,10 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
                   <Scale className="w-5 h-5" />
                 </div>
                 <h3 className="font-bold text-slate-900 dark:text-white text-base">
-                  3. Simulators &amp; Review Lab
+                  3. Interactive Review &amp; Testing Tools
                 </h3>
                 <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                  Try interactive tools hands-on: evaluate study protocols, run Statbarn SDC suppression checks, test OPA Rego rules, scrub LLM prompts, or generate manifests.
+                  Check a study proposal and run Statistical Disclosure Control reviews, write and test automated policy rules, inspect AI coding safeguards, or review enclave deployment guides.
                 </p>
               </div>
               <div className="space-y-2 pt-3 border-t border-slate-100 dark:border-slate-800">
@@ -321,20 +321,20 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
                   onClick={() => onSelectTab('govern-assure')}
                   className="w-full py-2.5 px-3 rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-semibold text-sm flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
                 >
-                  <span>Govern &amp; Assure + SDC</span>
+                  <span>Check Proposals &amp; Run SDC Review</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
                 <button
                   onClick={() => onSelectTab('sandbox')}
                   className="w-full py-2 px-3 rounded-lg bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-750 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 text-xs sm:text-sm font-medium transition-colors cursor-pointer"
                 >
-                  OPA Rego Policy Sandbox
+                  Generate &amp; Test Automated Rules
                 </button>
                 <button
                   onClick={() => onSelectTab('llm-security')}
                   className="w-full py-2 px-3 rounded-lg bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-750 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 text-xs sm:text-sm font-medium transition-colors cursor-pointer"
                 >
-                  LLM Redaction &amp; Enclave Lab
+                  Safe AI &amp; Coding Assistants Lab
                 </button>
               </div>
             </div>
@@ -346,10 +346,10 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
                   <Sparkles className="w-5 h-5" />
                 </div>
                 <h3 className="font-bold text-slate-900 dark:text-white text-base">
-                  4. Tracked Quizzes &amp; Learning
+                  4. Tracked Quizzes &amp; Certificates
                 </h3>
                 <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                  Check your confidence across Five Safes, SHACL, OPA Rego, SDC thresholds, FOIA, and enclave security with downloadable completion certificates.
+                  Test your understanding of the Five Safes, SHACL validation, OPA Rego rules, Statistical Disclosure Control, Freedom of Information duties, and enclave security, then download a certificate.
                 </p>
               </div>
               <div className="space-y-2 pt-3 border-t border-slate-100 dark:border-slate-800">
@@ -357,7 +357,7 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
                   onClick={() => onSelectTab('quiz')}
                   className="w-full py-2.5 px-3 rounded-lg bg-[#00A389] hover:bg-emerald-700 text-white font-semibold text-sm flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
                 >
-                  <span>Launch Quiz</span>
+                  <span>Start a Practice Assessment</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
                 <button
@@ -380,10 +380,10 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
               <HeartHandshake className="w-5 h-5 text-[#047857] dark:text-emerald-400 shrink-0 mt-0.5" />
               <div className="text-sm space-y-0.5">
                 <strong className="text-[#065f46] dark:text-emerald-300 font-bold block text-base">
-                  Foundations Pathway Active (High-Level Desk Reference &amp; Statutory Overview)
+                  Plain-English Foundations Pathway Active
                 </strong>
                 <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
-                  Filtered view for Caldicott Guardians, Information Governance Leads, Research Ethics Committees, researchers, and interested members of the public.
+                  This pathway highlights plain-English guides and review tools for Caldicott Guardians, Information Governance Leads, Research Ethics Committees, researchers, and interested members of the public.
                 </p>
               </div>
             </div>
@@ -399,16 +399,16 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
             <div className="rounded-xl bg-white dark:bg-slate-900 border border-emerald-200 dark:border-emerald-800/70 p-6 space-y-4 flex flex-col justify-between shadow-xs h-full">
               <div className="space-y-2.5">
                 <span className="text-xs font-mono font-bold text-[#047857] dark:text-emerald-400 uppercase">Step 1 · Statutory Baseline</span>
-                <h3 className="text-lg font-bold text-slate-900 dark:text-white">Foundations Desk Reference &amp; Schematic</h3>
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white">Read the Plain-English Governance Guide</h3>
                 <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  Walk through the 10-stage IG &amp; Ethics schematic with statutory hand-offs across Caldicott 1–8, Section 251, UK GDPR, Statbarn outputs, and FOIA readiness.
+                  Follow the 10-stage Information Governance and ethics workflow, including Caldicott Principles 1–8, Section 251 rules, UK GDPR duties, Statbarn output checks, and Freedom of Information readiness.
                 </p>
               </div>
               <button
                 onClick={() => onSelectTab('governance-atlas')}
                 className="w-full py-2.5 rounded-lg bg-[#00A389] hover:bg-emerald-700 text-white font-semibold text-sm flex items-center justify-center gap-2 cursor-pointer"
               >
-                <span>Open Foundations</span>
+                <span>Open Plain-English Guide</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
             </div>
@@ -416,9 +416,9 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
             <div className="rounded-xl bg-white dark:bg-slate-900 border border-emerald-200 dark:border-emerald-800/70 p-6 space-y-4 flex flex-col justify-between shadow-xs h-full">
               <div className="space-y-2.5">
                 <span className="text-xs font-mono font-bold text-[#047857] dark:text-emerald-400 uppercase">Step 2 · Panel Review</span>
-                <h3 className="text-lg font-bold text-slate-900 dark:text-white">Assurance Workspace &amp; Evidence Packs</h3>
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white">Check a Study Proposal &amp; Prepare Evidence</h3>
                 <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  Simulate ethics/IG protocol gates, review Caldicott 8 public register templates, and inspect a standardized evidence pack before committee sign-off.
+                  Test ethics and Information Governance rules against a study proposal, review Caldicott Principle 8 public register templates, and inspect a standardised evidence pack before committee sign-off.
                 </p>
               </div>
               <div className="space-y-2">
@@ -426,31 +426,31 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
                   onClick={() => onSelectTab('govern-assure')}
                   className="w-full py-2.5 rounded-lg bg-[#0F294A] hover:bg-[#005EB8] text-white font-semibold text-sm flex items-center justify-center gap-2 cursor-pointer"
                 >
-                  <span>Enter Review Workspace</span>
+                  <span>Open Proposal Review Workspace</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
                 <button
                   onClick={() => setIsEvidenceModalOpen(true)}
                   className="w-full py-2 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-[#047857] dark:text-emerald-300 font-medium text-sm cursor-pointer"
                 >
-                  Preview Evidence Pack
+                  Preview a Sample Evidence Pack
                 </button>
               </div>
             </div>
 
             <div className="rounded-xl bg-white dark:bg-slate-900 border border-emerald-200 dark:border-emerald-800/70 p-6 space-y-4 flex flex-col justify-between shadow-xs h-full">
               <div className="space-y-2.5">
-                <span className="text-xs font-mono font-bold text-[#047857] dark:text-emerald-400 uppercase">Step 3 · Competency Check</span>
-                <h3 className="text-lg font-bold text-slate-900 dark:text-white">Certificated IG &amp; SDC Quizzes</h3>
+                <span className="text-xs font-mono font-bold text-[#047857] dark:text-emerald-400 uppercase">Step 3 · Knowledge Check</span>
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white">Complete Governance &amp; Disclosure Quizzes</h3>
                 <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  Complete Five Safes, Quantitative SDC, and AI Governance quiz domains with tracked progress and verifiable completion certificates.
+                  Check your knowledge across the Five Safes, Statistical Disclosure Control, and AI governance domains, and download a completion certificate.
                 </p>
               </div>
               <button
                 onClick={() => onSelectTab('quiz')}
                 className="w-full py-2.5 rounded-lg bg-slate-900 dark:bg-slate-800 hover:bg-[#005EB8] text-white font-semibold text-sm flex items-center justify-center gap-2 cursor-pointer"
               >
-                <span>Open Quiz</span>
+                <span>Open Knowledge Assessment</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
             </div>
@@ -466,10 +466,10 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
               <Code2 className="w-5 h-5 text-[#005EB8] dark:text-sky-400 shrink-0 mt-0.5" />
               <div className="text-sm space-y-0.5">
                 <strong className="text-[#0c2340] dark:text-sky-300 font-bold block text-base">
-                  PaC Playbook Pathway Active (Architecture, Manifests &amp; Ontologies)
+                  Technical &amp; Policy-as-Code Pathway Active
                 </strong>
                 <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
-                  Filtered engineering route for Data Stewards, Cloud Architects, and SREs implementing W3C SHACL shapes, OPA Rego PDPs, and least-privilege enclaves.
+                  This pathway highlights engineering materials for Data Stewards, Cloud Architects, and Site Reliability Engineers implementing W3C SHACL rules, Open Policy Agent Rego bundles, and least-privilege enclaves.
                 </p>
               </div>
             </div>
@@ -484,10 +484,10 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 items-stretch">
             <div className="rounded-xl bg-white dark:bg-slate-900 border border-sky-200 dark:border-sky-800/70 p-6 space-y-4 flex flex-col justify-between shadow-xs h-full">
               <div className="space-y-2.5">
-                <span className="text-xs font-mono font-bold text-[#005EB8] dark:text-sky-400 uppercase">Step 1 · Ontology &amp; Spec</span>
-                <h3 className="text-lg font-bold text-slate-900 dark:text-white">PaC Playbook &amp; Semantic Topology</h3>
+                <span className="text-xs font-mono font-bold text-[#005EB8] dark:text-sky-400 uppercase">Step 1 · Rules &amp; Traceability</span>
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white">Read the Policy-as-Code Playbook &amp; Rule Map</h3>
                 <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  Inspect how OWL/RDF metadata resolves Open-World Assumptions via W3C SHACL shapes and compiles to deterministic Rego bundles &amp; PROV-O / RO-Crate records.
+                  See how structured legal metadata turns into closed-world W3C SHACL validation shapes, deterministic Open Policy Agent Rego bundles, and W3C PROV-O audit records.
                 </p>
               </div>
               <div className="space-y-2">
@@ -495,24 +495,24 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
                   onClick={() => onSelectTab('playbook')}
                   className="w-full py-2.5 rounded-lg bg-[#005EB8] hover:bg-[#0c2340] text-white font-semibold text-sm flex items-center justify-center gap-2 cursor-pointer"
                 >
-                  <span>Read PaC Playbook</span>
+                  <span>Read Policy-as-Code Playbook</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
                 <button
                   onClick={() => onSelectTab('graph')}
                   className="w-full py-2 rounded-lg bg-sky-50 dark:bg-sky-950/40 border border-sky-200 dark:border-sky-800 text-[#005EB8] dark:text-sky-300 font-medium text-sm cursor-pointer"
                 >
-                  Explore Semantic Topology Graph
+                  Open Interactive Rule &amp; Legal Map
                 </button>
               </div>
             </div>
 
             <div className="rounded-xl bg-white dark:bg-slate-900 border border-sky-200 dark:border-sky-800/70 p-6 space-y-4 flex flex-col justify-between shadow-xs h-full">
               <div className="space-y-2.5">
-                <span className="text-xs font-mono font-bold text-[#005EB8] dark:text-sky-400 uppercase">Step 2 · Policy &amp; Enclave Hardening</span>
-                <h3 className="text-lg font-bold text-slate-900 dark:text-white">OPA Sandbox &amp; AI Enclave Security</h3>
+                <span className="text-xs font-mono font-bold text-[#005EB8] dark:text-sky-400 uppercase">Step 2 · Automated Rule Testing &amp; AI Enclaves</span>
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white">Test Policy Code &amp; Coding Assistant Safeguards</h3>
                 <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  Test fail-closed OPA Rego evaluation, inspect .harness_ignore &amp; AST scrubbing proxies, and enforce air-gapped CRAN/PyPI/Docker mirrors.
+                  Generate and test live Open Policy Agent Rego rules, inspect prompt-scrubbing proxies, and verify air-gapped CRAN, PyPI, and container mirrors.
                 </p>
               </div>
               <div className="space-y-2">
@@ -520,14 +520,14 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
                   onClick={() => onSelectTab('sandbox')}
                   className="w-full py-2.5 rounded-lg bg-[#0F294A] hover:bg-[#005EB8] text-white font-semibold text-sm flex items-center justify-center gap-2 cursor-pointer"
                 >
-                  <span>Launch OPA Rego Sandbox</span>
+                  <span>Open Rule Generator &amp; Tester</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
                 <button
                   onClick={() => onSelectTab('llm-security')}
                   className="w-full py-2 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-medium text-sm cursor-pointer"
                 >
-                  Inspect Enclave &amp; LLM Security
+                  Inspect Coding Assistant &amp; AI Safeguards
                 </button>
               </div>
             </div>
@@ -535,9 +535,9 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
             <div className="rounded-xl bg-white dark:bg-slate-900 border border-sky-200 dark:border-sky-800/70 p-6 space-y-4 flex flex-col justify-between shadow-xs h-full">
               <div className="space-y-2.5">
                 <span className="text-xs font-mono font-bold text-[#005EB8] dark:text-sky-400 uppercase">Step 3 · Least-Privilege Rollout</span>
-                <h3 className="text-lg font-bold text-slate-900 dark:text-white">Build, Webhook &amp; Rollout Schedule</h3>
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white">Connect Rules to Cloud Enclaves Safely</h3>
                 <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  Deploy namespaced evaluate-only ValidatingWebhookConfiguration manifests with break-glass selectors and decision gate traceability.
+                  Deploy namespaced, evaluate-only Kubernetes admission configurations with break-glass safety selectors, and follow a 16-week non-disruptive rollout schedule.
                 </p>
               </div>
               <div className="space-y-2">
@@ -545,7 +545,7 @@ export const GatewayPortal: React.FC<GatewayPortalProps> = ({
                   onClick={() => onSelectTab('build-deploy')}
                   className="w-full py-2.5 rounded-lg bg-slate-900 dark:bg-slate-800 hover:bg-[#005EB8] text-white font-semibold text-sm flex items-center justify-center gap-2 cursor-pointer"
                 >
-                  <span>Open Build &amp; Deploy Workstation</span>
+                  <span>Open Engineering Deployment Guide</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
                 <button

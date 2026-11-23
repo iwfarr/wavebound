@@ -91,11 +91,10 @@ export const ProgressDashboard: React.FC<ProgressDashboardProps> = ({
             <WaveboundLogo variant="badge" size="sm" />
             <div className="space-y-2">
               <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-                Project Wavebound: Progress Tracker &amp; Mastery
+                Learning Progress Tracker &amp; Completion Certificates
               </h1>
               <p className="text-slate-700 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
-                Track your journey through the Wavebound Policy-as-Code Playbook. Review your section completion,
-                quiz attempt history, highest test scores, and earned certifications.
+                Track your progress through the Wavebound Policy-as-Code Playbook, review your quiz attempt history and highest scores, and download your completion certificates.
               </p>
             </div>
           </div>

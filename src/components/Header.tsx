@@ -81,62 +81,62 @@ interface SearchDestinationItem {
 const SEARCH_SIMULATORS_AND_VIEWS: SearchDestinationItem[] = [
   {
     id: 'sim-iso27001-isms',
-    title: 'ISO 27001 ISMS, SoA & DEA Build-Up Simulator',
-    desc: '4 audit roles, 6-phase 24-week playbook, Clauses 4–10 checklists, UKSA SAQ V3.1 Five Safes map & Docs-to-OPA claim simulator',
+    title: 'ISO 27001 & Digital Economy Act Build-Up Planner',
+    desc: 'Review the four audit roles, a 24-week implementation plan, Clauses 4 to 10 checklists, and the UK Statistics Authority Five Safes mapping.',
     keywords: ['iso27001', 'iso 27001', '27001', 'isms', 'soa', 'statement of applicability', 'dea', 'buildup', 'simulator', 'roles', 'cadence', 'roadmap', 'clause', 'audit'],
-    badge: 'Simulator',
+    badge: 'Workspace',
     action: 'govern-assure',
     governAssureView: 'isms_dea_buildup'
   },
   {
     id: 'sim-iso27001-procurement',
-    title: 'Procurement, SATRE 2.0, EHDS, DSPT & ISO 27001:2022 Matrix',
-    desc: 'Interactive ISO/IEC 27001:2022 Annex A.5–A.8, SATRE 2.0 (5 pillars), EU EHDS (2025/327), NHS DSPT & DCB0129 compliance matrix and clinical hazard log',
+    title: 'Procurement, SATRE 2.0, EHDS, DSPT & ISO 27001 Matrix',
+    desc: 'Compare ISO/IEC 27001 controls, all five SATRE 2.0 pillars, European Health Data Space rules, NHS DSPT mandates, and DCB0129 clinical safety checks.',
     keywords: ['iso27001', 'iso 27001', 'procurement', 'matrix', 'satre', 'satre 2.0', 'federation', 'ehds', '2025/327', 'dspt', 'annex a', 'dcb0129', 'compliance', 'simulator'],
-    badge: 'Simulator',
+    badge: 'Workspace',
     action: 'govern-assure',
     governAssureView: 'procurement_readiness'
   },
   {
     id: 'sim-protocol-evaluator',
-    title: 'Governance Protocol Evaluator Simulator',
-    desc: 'Test Five Safes, Section 251 CAG, REC ethics, data tiers, AI sponsorship & fail-closed gate verdicts',
+    title: 'Check a Research Proposal & Prepare a Governance Evidence Pack',
+    desc: 'Evaluate a study proposal against the Five Safes, Section 251, Research Ethics approval, data tiers, and AI sponsorship safeguards.',
     keywords: ['simulator', 'protocol', 'evaluator', 'five safes', 'caldicott', 's251', 'govern', 'assure'],
-    badge: 'Simulator',
+    badge: 'Workspace',
     action: 'govern-assure',
     governAssureView: 'simulator'
   },
   {
     id: 'sim-sdc-airlock',
-    title: 'Quantitative SDC & Airlock Egress Simulator',
-    desc: 'Calculate k >= 10 suppression, (1, 80%) dominance checks, Statbarn rules & auditable dual-reviewer airlock release',
+    title: 'Statistical Disclosure Control (SDC) & Airlock Output Review',
+    desc: 'Test minimum cell counts, top-contributor dominance limits, Statbarn principles, and two-person airlock output approval workflows.',
     keywords: ['sdc', 'airlock', 'statbarn', 'suppression', 'dominance', 'safe outputs', 'simulator', 'auditable'],
-    badge: 'Simulator',
+    badge: 'Workspace',
     action: 'govern-assure',
     governAssureView: 'sdc_hub'
   },
   {
     id: 'sim-opa-sandbox',
-    title: 'OPA Rego Policy Sandbox',
-    desc: 'Interactive Rego policy evaluator testing JSON admission & airlock egress inputs live',
+    title: 'Automated Policy Rule Generator & Live Rule Tester',
+    desc: 'Translate plain-English governance rules into SHACL and Open Policy Agent Rego code and test sample output tables and workspace requests.',
     keywords: ['opa', 'rego', 'sandbox', 'simulator', 'json', 'policy-as-code', 'pac'],
-    badge: 'Simulator',
+    badge: 'Tester',
     action: 'tab',
     tab: 'sandbox'
   },
   {
     id: 'sim-llm-enclave',
-    title: 'AI & Autonomous LLM Security Enclave Simulator',
-    desc: 'Test human sponsorship, read-only MCP tool policies, ZDR boundaries & ISO/IEC 42001 guardrails',
+    title: 'Safe Use of Coding Assistants & AI Models Inside Enclaves',
+    desc: 'Test prompt scrubbing, read-only tool boundaries, zero-data-retention controls, and NHS guidance for coding assistants in secure environments.',
     keywords: ['ai', 'llm', 'mcp', 'agent', 'enclave', 'iso 42001', 'simulator'],
-    badge: 'Simulator',
+    badge: 'Lab',
     action: 'tab',
     tab: 'llm-security'
   },
   {
     id: 'view-foundations',
-    title: 'Foundations & 10-Stage Schematic (Safe Outputs)',
-    desc: 'Plain-English governance desk reference, 10-stage workflow, auditable output approval hand-offs & FOIA transparency',
+    title: 'Foundations: Plain-English Governance Desk Reference',
+    desc: 'Read plain-English guidance covering the 10-stage governance workflow, output approval hand-offs, and Freedom of Information transparency.',
     keywords: ['foundations', 'schematic', 'safe outputs', 'hand-offs', 'auditable', 'caldicott', 'ig guide'],
     badge: 'Foundations',
     action: 'tab',
@@ -144,8 +144,8 @@ const SEARCH_SIMULATORS_AND_VIEWS: SearchDestinationItem[] = [
   },
   {
     id: 'quiz-iso27001-dea',
-    title: 'Quiz: ISO 27001 & DEA 2017 (45 Questions)',
-    desc: 'Standalone practice exam covering ISO/IEC 27001:2022 Clauses 4–10, Annex A, roles, cadence & UKSA DEA accreditation',
+    title: 'Quiz: ISO 27001 & Digital Economy Act 2017 (45 Questions)',
+    desc: 'Take a 45-question practice assessment covering ISO/IEC 27001:2022 Clauses 4 to 10, Annex A controls, audit roles, and UK accreditation rules.',
     keywords: ['quiz', 'exam', 'iso27001', 'iso 27001', 'dea', '2017', 'isms', 'test'],
     badge: 'Quiz',
     action: 'quiz',
@@ -273,48 +273,48 @@ export const Header: React.FC<HeaderProps> = ({
   const playbookGuidesGroup: NavGroupItem[] = [
     {
       id: 'playbook',
-      label: 'Wavebound PaC Playbook',
-      desc: 'Step-by-step plain-English & technical guide from ontology to safeguards',
+      label: 'Wavebound Policy-as-Code Playbook',
+      desc: 'Read the full guide explaining how legal rules translate into machine-checkable safeguards.',
       icon: <FileText className="w-4 h-4 text-sky-400" />
     },
     {
       id: 'implementation-track',
-      label: 'Transitioning to Production: Rollout & Decisions',
-      desc: '16-week non-breaking policy adoption roadmap, checklists & D-001–D-009 sign-offs',
+      label: 'Rolling Out Rules Without Service Disruption',
+      desc: 'Follow the 16-week deployment plan, staged safety checks, and architectural sign-off records.',
       icon: <Workflow className="w-4 h-4 text-purple-400" />
     },
     {
       id: 'graph',
-      label: 'Ontology Topology Graph',
-      desc: 'Interactive 4-lens knowledge map tracing rules from SHACL into OPA Rego',
+      label: 'Interactive Rule & Legal Traceability Map',
+      desc: 'Explore a visual diagram tracing statutory duties through SHACL shapes into OPA Rego code.',
       icon: <Layers className="w-4 h-4 text-teal-400" />
     },
     {
       id: 'concepts',
-      label: 'Concepts Visual Primer',
-      desc: 'Quick visual tour of AI Five Safes, Caldicott 1–8, Data Catalogue & SATRE',
+      label: 'Visual Primer: Core Concepts & Frameworks',
+      desc: 'Browse a visual summary of the Five Safes, Caldicott Principles, data tiers, SATRE 2.0, and EHDS.',
       icon: <BookOpen className="w-4 h-4 text-amber-300" />
     }
   ];
 
-  // Pillar 2: Evidence & Resources (foundations, evidence pack, glossary, further resources)
+  // Pillar 2: Evidence & Resources (foundations, glossary, further resources)
   const evidenceResourcesGroup: NavGroupItem[] = [
     {
       id: 'governance-atlas',
-      label: 'Foundations & 10-Stage Schematic',
-      desc: 'Plain-English desk reference, statutory workflow, FOIA summary & templates',
+      label: 'Foundations: Plain-English Governance Reference',
+      desc: 'Read a jargon-free guide covering the 10-stage governance workflow, templates, and FOIA readiness.',
       icon: <HeartHandshake className="w-4 h-4 text-emerald-300" />
     },
     {
       id: 'glossary',
-      label: 'Governance & Architecture Glossary',
-      desc: 'Alphabetical A–Z dictionary and visual term-relationship map',
+      label: 'Plain-English Governance & Technical Glossary',
+      desc: 'Look up alphabetical definitions and inspect an interactive map showing how key terms connect.',
       icon: <Bookmark className="w-4 h-4 text-slate-300" />
     },
     {
       id: 'resources',
-      label: 'Further Resources & Official Standards',
-      desc: 'Searchable library of laws, ISO standards, DSA, Statbarn, DataSHIELD, RO-Crate & EHDS',
+      label: 'Official UK & EU Laws, Standards & Further Reading',
+      desc: 'Search official laws, ISO standards, Statbarn, DataSHIELD, RO-Crate, and European Health Data Space links.',
       icon: <ExternalLink className="w-4 h-4 text-cyan-300" />
     }
   ];
@@ -323,26 +323,26 @@ export const Header: React.FC<HeaderProps> = ({
   const simulatorsLabGroup: NavGroupItem[] = [
     {
       id: 'govern-assure',
-      label: 'Govern & Assure Review Workspace',
-      desc: 'Live protocol gate evaluator, Statbarn SDC simulator & statutory matrix',
+      label: 'Check a Proposal & Run Statistical Disclosure Control',
+      desc: 'Check study proposals against UK rules, run full disclosure math and airlock reviews, and compile evidence packs.',
       icon: <Scale className="w-4 h-4 text-amber-400" />
     },
     {
       id: 'sandbox',
-      label: 'OPA Rego Policy Sandbox',
-      desc: 'Test realistic research requests live against fail-closed policy rules',
+      label: 'Automated Policy Rule Generator & Live Rule Tester',
+      desc: 'Generate SHACL and Rego rules from plain English and test sample table or workspace access payloads.',
       icon: <Cpu className="w-4 h-4 text-emerald-400" />
     },
     {
       id: 'llm-security',
-      label: 'LLM Redaction & Enclave Security Lab',
-      desc: 'Interactive AST prompt scrubber, .harness_ignore & zero-egress firewall controls',
+      label: 'Safe Use of Coding Assistants & AI Models Inside Enclaves',
+      desc: 'Test prompt scrubbing, read-only AI tool limits, and zero-egress controls for coding assistants in secure enclaves.',
       icon: <Bot className="w-4 h-4 text-cyan-300" />
     },
     {
       id: 'build-deploy',
-      label: 'Build & Deploy Workstation',
-      desc: 'Interactive SHACL/Rego generator & least-privilege container/mirror manifests',
+      label: 'Engineering Guide: Connecting Rules to Cloud Enclaves',
+      desc: 'Inspect data dictionaries, least-privilege Kubernetes configurations, and air-gapped software mirror patterns.',
       icon: <Code2 className="w-4 h-4 text-sky-300" />
     }
   ];
@@ -678,7 +678,7 @@ export const Header: React.FC<HeaderProps> = ({
                 onMouseLeave={handleMouseLeave}
               >
                 <div className="px-2.5 py-1.5 text-xs font-semibold text-amber-300 border-b border-[#1b3f68]">
-                  Pillar 3 · Interactive Reviews, SDC, Rego &amp; Enclaves
+                  Pillar 3 · Proposal Review, Statistical Disclosure Control &amp; Enclave Testing
                 </div>
                 {simulatorsLabGroup.map((subItem) => {
                   const isSubActive = activeTab === subItem.id;

@@ -48,7 +48,7 @@ const PRESET_REQUIREMENTS = [
     id: 'genomics',
     label: 'Genomic Sequence Egress',
     icon: 'Dna',
-    shortPrompt: 'Genomic sequence export requiring cohort >= 25, rare variant flags masked, and REC genomic consent.',
+    shortPrompt: 'This rule requires a cohort of at least 25 individuals, masks rare variants, and checks for genomic ethics consent.',
     prompt: 'Genomic data egress policy: Any tabular or summary export containing sequence variants must have an observed cohort size of at least 25 individuals (k >= 25), must strictly mask all rare variant indicators (< 1% frequency), and must verify explicit NHS REC genomic ethics protocol approval.',
     enforcementPoint: 'Airlock Egress PEP (Airgap Gate)'
   },
@@ -56,7 +56,7 @@ const PRESET_REQUIREMENTS = [
     id: 'mcp-agent',
     label: 'Autonomous AI Agent Bounds',
     icon: 'Bot',
-    shortPrompt: 'Autonomous analytics LLM agent restricted to read-only SQL, max 100 rows, and zero internet egress.',
+    shortPrompt: 'This rule restricts an analytics assistant to read-only SQL queries, at most 100 rows, and zero internet egress.',
     prompt: 'Autonomous AI Analytics Agent Model Context Protocol (MCP) boundary: LLM agents may only invoke the execute_sql_query tool with SELECT statements returning a maximum of 100 rows. Destructive DDL/DML statements (DROP, ALTER, INSERT, UPDATE, DELETE) are forbidden, and the host enclave must have zero internet egress.',
     enforcementPoint: 'MCP Gateway Policy Decision Point (PEP)'
   },
@@ -64,7 +64,7 @@ const PRESET_REQUIREMENTS = [
     id: 'break-glass',
     label: 'Break-Glass Emergency Access',
     icon: 'Lock',
-    shortPrompt: 'Senior consultant urgent clinical investigation requiring Caldicott dual-signoff and max 4h session.',
+    shortPrompt: 'This rule allows urgent clinical safety access only with Caldicott dual sign-off and a four-hour session limit.',
     prompt: 'Emergency Break-Glass access for senior clinicians: Permit access to Tier 3 clinical data during urgent safety investigations. Requires dual authorization signed by the Caldicott Guardian, active Datix clinical incident reference, maximum session duration of 4 hours, and continuous enhanced keystroke auditing.',
     enforcementPoint: 'Namespaced Admission Controller (Audit & Alert)'
   },
@@ -72,7 +72,7 @@ const PRESET_REQUIREMENTS = [
     id: 'external-collab',
     label: 'External Academic Collaborator',
     icon: 'Scale',
-    shortPrompt: 'Non-NHS academic access limited to Tier 1 synthetic data with MFA and max 2h session.',
+    shortPrompt: 'This rule limits external academic collaborators to Tier 1 synthetic data with multi-factor authentication and a two-hour session limit.',
     prompt: 'External academic collaborator access: Non-NHS affiliated researchers must be restricted exclusively to Tier 1 Synthetic or Aggregate datasets. The session requires verified hardware MFA, active institutional accreditation, and a maximum idle timeout of 2 hours.',
     enforcementPoint: 'Namespaced Admission Controller (Audit & Alert)'
   },
@@ -80,7 +80,7 @@ const PRESET_REQUIREMENTS = [
     id: 'federated',
     label: 'Federated Model Weights',
     icon: 'Layers',
-    shortPrompt: 'Federated learning airlock allowing only weight gradients with epsilon <= 1.0 differential privacy.',
+    shortPrompt: 'This rule permits federated model weights to leave the enclave only when differential privacy noise is within the budget.',
     prompt: 'Federated learning model weight egress: Only aggregated gradient tensors and model parameters may egress the enclave. Requires differential privacy noise with epsilon <= 1.0, zero patient-level embeddings or gradients, and signed review from the output checking team.',
     enforcementPoint: 'Airlock Egress PEP (Airgap Gate)'
   },
@@ -88,7 +88,7 @@ const PRESET_REQUIREMENTS = [
     id: 'dea-linkage',
     label: 'DEA 2017 Data Linkage',
     icon: 'Scale',
-    shortPrompt: 'Public authority linkage requiring UKSA RAP approval, accredited processor enclave, and s67 compliance.',
+    shortPrompt: 'This rule requires UK Statistics Authority panel approval, an accredited processing enclave, and Digital Economy Act compliance.',
     prompt: 'Digital Economy Act 2017 Part 5 Chapter 5 public authority data linkage: Cross-departmental linkage must have active UKSA Research Accreditation Panel (RAP) project accreditation, must run exclusively within an Accredited Processor secure enclave with zero internet egress, researcher must hold verified Safe Researcher accreditation, and output checking must enforce k >= 10 and dominance <= 80%.',
     enforcementPoint: 'Namespaced Admission Controller (Audit & Alert)'
   },
@@ -96,7 +96,7 @@ const PRESET_REQUIREMENTS = [
     id: 'iso-42001-aims',
     label: 'ISO 42001 AI Governance',
     icon: 'ShieldCheck',
-    shortPrompt: 'ISO/IEC 42001 AIMS policy requiring risk tier classification, training provenance, and bias audit.',
+    shortPrompt: 'This rule enforces ISO/IEC 42001 risk classification, documented training provenance, and bias evaluation before deployment.',
     prompt: 'ISO/IEC 42001:2023 Artificial Intelligence Management System (AIMS) governance: Any model training or inference session within data analysis & intelligence platforms must document risk tier classification, must verify cryptographic training data provenance under ISO/IEC 5259, and must pass algorithmic bias and drift evaluation before deployment.',
     enforcementPoint: 'Namespaced Admission Controller (Audit & Alert)'
   },
@@ -104,7 +104,7 @@ const PRESET_REQUIREMENTS = [
     id: 'dcb-clinical-safety',
     label: 'DCB0129 Clinical Safety Sign-off',
     icon: 'Bot',
-    shortPrompt: 'Clinical Safety Officer (CSO) sign-off, Hazard Log hazard index <= 2, and SaMD UK MDR clearance.',
+    shortPrompt: 'This rule checks for Clinical Safety Officer sign-off, an acceptable residual hazard score, and UK medical device clearance.',
     prompt: 'DCB0129 / DCB0160 Clinical Risk Management & SaMD clearance: Prior to egressing any health software or diagnostic algorithm for NHS deployment, the package must hold an active Clinical Safety Case Report signed by a registered Clinical Safety Officer (CSO), verified Hazard Log with residual risk index <= 2, and UK MDR 2002 SaMD conformity assessment.',
     enforcementPoint: 'Airlock Egress PEP (Airgap Gate)'
   }
@@ -1148,18 +1148,18 @@ allow {
           <div className="flex items-center gap-2">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md bg-cyan-950/80 border border-cyan-800 text-cyan-300 text-xs font-mono font-bold">
               <Code2 className="w-3.5 h-3.5 text-cyan-400" />
-              <span>Deterministic Policy-as-Code Synthesizer</span>
+              <span>Plain-English Rule Translator</span>
             </span>
-            <span className="text-xs text-slate-400 font-mono">Deterministic Engine · Microsecond Latency</span>
+            <span className="text-xs text-slate-400 font-mono">Deterministic Rule Generator</span>
           </div>
 
           <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-            Governance Requirement to Policy-as-Code Synthesizer
+            Turn Plain-English Governance Rules into Machine-Checkable Code
           </h2>
 
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-            Specify a research data governance requirement, clinical disclosure threshold, or compute isolation rule in plain English.
-            The engine deterministically synthesizes closed-world <strong>W3C SHACL shapes</strong>, compiles high-performance <strong>OPA Rego authorization rules</strong>, and generates live test fixtures for instant sandbox verification across data analysis &amp; intelligence platforms and secure research enclaves.
+            Write a data governance requirement, disclosure threshold, or enclave isolation rule in plain English.
+            This generator produces matching <strong>W3C SHACL validation shapes</strong>, <strong>Open Policy Agent (OPA) Rego rules</strong>, and sample JSON test inputs so you can test how the rule behaves before deploying it.
           </p>
 
           {/* Educational Purpose & Point-of-Implementation Responsibility Disclaimer */}
@@ -1167,10 +1167,10 @@ allow {
             <AlertTriangle className="w-4 h-4 text-amber-400 shrink-0 mt-1" />
             <div className="space-y-1">
               <strong className="text-amber-300 font-semibold uppercase tracking-wider text-xs block">
-                Educational &amp; Reference Notice
+                Educational and Reference Notice
               </strong>
               <p className="text-amber-100/90 leading-relaxed">
-                This policy synthesizer and its generated shapes and rules are provided strictly for educational and reference purposes. This playbook is deliberately organisationally agnostic and as such should be reviewed and approved by relevant decision makers at an organisational level. All regulatory risks, legal basis determinations, and deployment decisions are the responsibility of the adopting organization at the point of implementation. Generated rules must be independently reviewed, audited, and tested against organizational security baselines before production deployment.
+                This rule generator and its output snippets are provided strictly for educational and reference purposes. Because this playbook is deliberately organisationally agnostic, every generated rule must be reviewed and approved by the relevant decision-makers within your organisation. All regulatory risks, lawful basis determinations, and production deployment decisions remain the responsibility of the adopting organisation, and every rule should be independently audited and tested against local security baselines before production use.
               </p>
             </div>
           </div>
@@ -1182,9 +1182,9 @@ allow {
         <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
           <span className="font-semibold uppercase tracking-wider text-slate-300 flex items-center gap-1.5">
             <Sliders className="w-3.5 h-3.5 text-cyan-400" />
-            <span>Curated Clinical Security Archetypes</span>
+            <span>Example Governance Rule Scenarios</span>
           </span>
-          <span className="text-xs text-slate-400">Click any preset to pre-fill requirement</span>
+          <span className="text-xs text-slate-400">Select any example below to populate the requirement box.</span>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 items-stretch">

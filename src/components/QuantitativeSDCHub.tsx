@@ -488,7 +488,7 @@ When presenting aggregate tables or public reports containing small cell counts,
 
           <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
             <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
-              Quantitative SDC Math &amp; Airlock Governance Gate
+              Statistical Disclosure Control (SDC) &amp; Airlock Output Review
             </h1>
             <button
               onClick={handleCopyMarkdownSOP}
@@ -500,7 +500,7 @@ When presenting aggregate tables or public reports containing small cell counts,
           </div>
 
           <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
-            Applies graph-navigated and machine-audited Information Governance to outbound clinical research exports. Mathematically models primary cell suppression, complementary secondary suppression to prevent marginal deduction, top-contributor dominance thresholds, and degrees-of-freedom bounds before candidate tables leave the airlock.
+            This workspace is the main home for checking whether research tables, statistical models, and charts are safe to export from a secure research environment. It demonstrates primary cell suppression, complementary secondary suppression to stop values being worked out from row or column totals, contributor dominance limits, and minimum degrees-of-freedom checks before two human reviewers approve an airlock release.
           </p>
 
           {/* Key Guarantees Strip */}
@@ -508,30 +508,30 @@ When presenting aggregate tables or public reports containing small cell counts,
             <div className="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-800 space-y-1.5 h-full flex flex-col">
               <span className="font-bold text-[#005EB8] dark:text-sky-400 flex items-center gap-1.5 text-xs sm:text-sm">
                 <ShieldAlert className="w-4 h-4 shrink-0" />
-                <span>Rule-of-Thumb: Primary Suppression (<span className="tabular-nums">k ≥ 10</span>)</span>
+                <span>Primary Cell Count Benchmark (<span className="tabular-nums">k &ge; 10</span>)</span>
               </span>
               <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                Flags cell counts under <span className="tabular-nums">10</span> (or <span className="tabular-nums">5</span> for local operational audits) as triage thresholds—reviewed in context under principles-based checking.
+                This check flags cell counts below <span className="tabular-nums">10</span> (or <span className="tabular-nums">5</span> for local operational audits) so output checkers can review the context under principles-based triage.
               </p>
             </div>
 
             <div className="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-800 space-y-1.5 h-full flex flex-col">
               <span className="font-bold text-amber-700 dark:text-amber-400 flex items-center gap-1.5 text-xs sm:text-sm">
                 <Hash className="w-4 h-4 shrink-0" />
-                <span>Secondary Deduction Shield</span>
+                <span>Protection Against Indirect Deduction</span>
               </span>
               <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                Suppresses complementary safe cells so values cannot be calculated from row or column marginal totals.
+                Complementary suppression hides additional safe cells so suppressed counts cannot be recalculated by subtracting other cells from row or column totals.
               </p>
             </div>
 
             <div className="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-800 space-y-1.5 h-full flex flex-col">
               <span className="font-bold text-[#047857] dark:text-emerald-400 flex items-center gap-1.5 text-xs sm:text-sm">
                 <Users className="w-4 h-4 shrink-0" />
-                <span>2-Person Cryptographic Airlock</span>
+                <span>Two-Person Audited Airlock Release</span>
               </span>
               <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                Combines automated SHACL/OPA shape checks with human SDC Lead sign-off and SHA-256 seal.
+                Output release combines automated rule checks with independent human sign-off from an accredited Statistical Disclosure Control Lead and a cryptographic integrity hash.
               </p>
             </div>
           </div>

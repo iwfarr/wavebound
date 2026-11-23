@@ -241,13 +241,13 @@ export const TechnicalConcepts: React.FC<TechnicalConceptsProps> = ({
           <div className="space-y-2 flex-1">
             <WaveboundLogo variant="badge" size="xs" className="mb-0.5" />
             <div className="text-xs font-semibold text-[#005EB8] dark:text-cyan-400">
-              Pillar 1 · Quick-Start Visual Orientation
+              Pillar 1 · Visual Orientation Guide
             </div>
             <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
-              Concepts Visual Primer &amp; Governance Frameworks
+              Visual Primer: Core Concepts &amp; Governance Frameworks
             </h1>
             <p className="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">
-              A clear visual reference covering our core building blocks, AI &amp; Five Safes, Caldicott Principles 1–8, Data Catalogue tiers, and SATRE 2.0 &amp; EHDS comparison. For full code recipes or live testing, jump into the <strong className="text-slate-900 dark:text-white">Wavebound PaC Playbook</strong> or <strong className="text-slate-900 dark:text-white">Simulators &amp; Lab</strong> below.
+              This visual guide introduces our core technical building blocks alongside AI governance under the Five Safes, the eight Caldicott Principles, data sensitivity tiers, and how SATRE 2.0 compares with the European Health Data Space. For full implementation recipes or live testing, you can continue to the <strong className="text-slate-900 dark:text-white">Wavebound Policy-as-Code Playbook</strong> or the <strong className="text-slate-900 dark:text-white">Interactive Review &amp; Testing Tools</strong>.
             </p>
           </div>
 

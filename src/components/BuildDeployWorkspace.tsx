@@ -99,19 +99,19 @@ export const BuildDeployWorkspace: React.FC<BuildDeployWorkspaceProps> = ({
           <div className="flex flex-wrap items-center gap-2 text-xs">
             <span className="font-semibold text-[#005EB8] dark:text-sky-400 bg-sky-50 dark:bg-sky-950/60 px-2.5 py-0.5 rounded border border-sky-200 dark:border-sky-800 flex items-center gap-1.5">
               <Code2 className="w-3.5 h-3.5" />
-              <span>Phases 4 &amp; 5: Air-Gapped Mirrors &amp; Least-Privilege Enclave Manifests</span>
+              <span>Phases 4 and 5: Air-Gapped Package Mirrors and Least-Privilege Enclave Configurations</span>
             </span>
             <span className="font-mono text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 px-2 py-0.5 rounded border border-slate-200 dark:border-slate-700">
-              Zero-Egress · Audit-and-Alert · Namespaced RBAC · SHACL Shapes
+              Zero Egress · Audit-and-Alert · Namespaced RBAC · SHACL Validation
             </span>
           </div>
 
           <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">
-            Developer Documentation &amp; Enterprise Governance Topology
+            Engineering Guide: Connecting Governance Rules to Cloud Enclaves
           </h1>
 
           <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
-            Engineered for patient and population safe and secure data and intelligence environments. Rather than re-architecting infrastructure from scratch, this workspace demonstrates how to apply graph-navigated, audited Information Governance (IG)—coupling formal W3C RDF/OWL ontologies, closed-world SHACL shapes, and microsecond OPA Rego policies to existing enclaves.
+            This guide shows platform engineers how to attach machine-checked Information Governance rules to existing secure research enclaves without rebuilding infrastructure from scratch. It explains how formal W3C Resource Description Framework (RDF) vocabularies, closed-world Shapes Constraint Language (SHACL) rules, and Open Policy Agent (OPA) Rego policies work alongside isolated compute namespaces and internal software mirrors.
           </p>
 
           <div className="pt-2 flex flex-wrap items-center gap-3 text-xs">
@@ -121,7 +121,7 @@ export const BuildDeployWorkspace: React.FC<BuildDeployWorkspaceProps> = ({
                 className="px-4 py-2 rounded-lg bg-[#0F294A] hover:bg-[#005EB8] text-white font-medium flex items-center gap-2 transition-colors cursor-pointer whitespace-nowrap"
               >
                 <Server className="w-3.5 h-3.5" />
-                <span>16-Week Implementation Track</span>
+                <span>View 16-Week Rollout Roadmap</span>
               </button>
             )}
             {onNavigateToGovernAssure && (
@@ -129,7 +129,7 @@ export const BuildDeployWorkspace: React.FC<BuildDeployWorkspaceProps> = ({
                 onClick={onNavigateToGovernAssure}
                 className="px-4 py-2 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-750 text-slate-800 dark:text-slate-200 font-medium border border-slate-200 dark:border-slate-700 flex items-center gap-1.5 transition-colors cursor-pointer whitespace-nowrap"
               >
-                <span>View Compliance Dossier Evaluator</span>
+                <span>Open Study Proposal &amp; Evidence Workspace</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             )}
@@ -148,13 +148,13 @@ export const BuildDeployWorkspace: React.FC<BuildDeployWorkspaceProps> = ({
           >
             <div className="font-bold text-sm text-slate-900 dark:text-white flex items-center justify-between w-full">
               <span className="flex items-center gap-1.5">
-                <Lock className="w-4 h-4 text-amber-600" />
-                <span>Decoupled IG Tags</span>
+                <Lock className="w-4 h-4 text-amber-600 shrink-0" />
+                <span>Separate Governance Tags from Clinical Schemas</span>
               </span>
-              <ArrowRight className="w-3.5 h-3.5 text-slate-400" />
+              <ArrowRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
             </div>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1.5 leading-relaxed">
-              Decoupled from volatile EHR/SNOMED schemas; scoped to Caldicott 1–8 and S251 under closed-world logic.
+              Governance labels stay independent of changing electronic health record schemas and enforce Caldicott Principles 1–8 and Section 251 rules under closed-world logic.
             </p>
           </button>
 
@@ -168,13 +168,13 @@ export const BuildDeployWorkspace: React.FC<BuildDeployWorkspaceProps> = ({
           >
             <div className="font-bold text-sm text-slate-900 dark:text-white flex items-center justify-between w-full">
               <span className="flex items-center gap-1.5">
-                <ShieldCheck className="w-4 h-4 text-[#005EB8]" />
-                <span>Workload Isolation</span>
+                <ShieldCheck className="w-4 h-4 text-[#005EB8] shrink-0" />
+                <span>Isolated Workspaces Without Cluster-Admin Rights</span>
               </span>
-              <ArrowRight className="w-3.5 h-3.5 text-slate-400" />
+              <ArrowRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
             </div>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1.5 leading-relaxed">
-              No cluster-admin rights; operates within restricted namespaces with audit-and-alert controllers.
+              Research sessions run inside restricted Kubernetes namespaces without cluster-wide administrator privileges, using audit-and-alert admission controls.
             </p>
           </button>
 
@@ -188,13 +188,13 @@ export const BuildDeployWorkspace: React.FC<BuildDeployWorkspaceProps> = ({
           >
             <div className="font-bold text-sm text-slate-900 dark:text-white flex items-center justify-between w-full">
               <span className="flex items-center gap-1.5">
-                <Database className="w-4 h-4 text-purple-600" />
-                <span>Direct Analytics Plane</span>
+                <Database className="w-4 h-4 text-purple-600 shrink-0" />
+                <span>Direct Data Path for Heavy Analytics</span>
               </span>
-              <ArrowRight className="w-3.5 h-3.5 text-slate-400" />
+              <ArrowRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
             </div>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1.5 leading-relaxed">
-              Heavy queries (DuckDB/PostgreSQL) bypass userspace Envoy proxies to eliminate TCP pool exhaustion.
+              High-throughput DuckDB and PostgreSQL analytics traffic bypasses userspace Envoy proxies so large queries do not exhaust network connection pools.
             </p>
           </button>
 
@@ -208,13 +208,13 @@ export const BuildDeployWorkspace: React.FC<BuildDeployWorkspaceProps> = ({
           >
             <div className="font-bold text-sm text-slate-900 dark:text-white flex items-center justify-between w-full">
               <span className="flex items-center gap-1.5">
-                <WifiOff className="w-4 h-4 text-[#047857]" />
-                <span>Air-Gap Reference</span>
+                <WifiOff className="w-4 h-4 text-[#047857] shrink-0" />
+                <span>Air-Gapped Internal Software Mirrors</span>
               </span>
-              <ArrowRight className="w-3.5 h-3.5 text-slate-400" />
+              <ArrowRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
             </div>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-1.5 leading-relaxed">
-              Internal CRAN, PyPI, and Harbor mirrors with 4-stage diode for locked-down clinical infrastructure.
+              Approved CRAN, PyPI, and Harbor container images enter locked-down clinical networks through a four-stage security verification diode.
             </p>
           </button>
         </div>
@@ -232,7 +232,7 @@ export const BuildDeployWorkspace: React.FC<BuildDeployWorkspaceProps> = ({
             }`}
           >
             <Layers className="w-3.5 h-3.5" />
-            <span>Semantic Graph Ontology &amp; SHACL Shapes</span>
+            <span>Governance Data Dictionary &amp; SHACL Rules</span>
           </button>
           <button
             onClick={() => setWorkspaceTab('manifests')}
@@ -243,7 +243,7 @@ export const BuildDeployWorkspace: React.FC<BuildDeployWorkspaceProps> = ({
             }`}
           >
             <Server className="w-3.5 h-3.5" />
-            <span>Least-Privilege Kubernetes Manifests &amp; Admission-and-Alert</span>
+            <span>Least-Privilege Kubernetes Configurations</span>
           </button>
           <button
             onClick={() => setWorkspaceTab('airgap')}
@@ -254,7 +254,7 @@ export const BuildDeployWorkspace: React.FC<BuildDeployWorkspaceProps> = ({
             }`}
           >
             <WifiOff className="w-3.5 h-3.5" />
-            <span>Air-Gapped Package Ingestion (Reference)</span>
+            <span>Air-Gapped Package Ingestion Guide</span>
           </button>
         </div>
 

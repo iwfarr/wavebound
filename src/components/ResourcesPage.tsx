@@ -72,10 +72,10 @@ export const ResourcesPage: React.FC<ResourcesPageProps> = ({
               <span>Pillar 2 · Shared Reading Library &amp; External References</span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-bold text-white tracking-tight text-balance">
-              Further Resources &amp; Official Standards
+              Official UK &amp; EU Laws, Standards &amp; Further Reading
             </h1>
             <p className="text-slate-200 text-sm sm:text-base leading-relaxed">
-              Explore the laws, public guidance, and technical specifications behind safe health data environments—bringing UK statutes, SATRE, Statbarn, DataSHIELD, RO-Crate, and European Health Data Space resources together in one place.
+              Browse the primary statutes, public guidance, and technical specifications that underpin safe health data research environments, bringing together UK legislation, SATRE 2.0, Statbarn, DataSHIELD, RO-Crate, and European Health Data Space documentation in one place.
             </p>
             {(onNavigateToSDCHub || onNavigateToGovernAssure) && (
               <div className="pt-1">
@@ -83,7 +83,7 @@ export const ResourcesPage: React.FC<ResourcesPageProps> = ({
                   onClick={handleOpenSDCGate}
                   className="text-sm text-cyan-300 hover:text-white underline font-semibold cursor-pointer inline-flex items-center gap-1.5"
                 >
-                  <span>Open Quantitative SDC Gate in Simulators &amp; Lab</span>
+                  <span>Open Statistical Disclosure Control (SDC) &amp; Airlock Review</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </button>
               </div>

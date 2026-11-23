@@ -146,11 +146,10 @@ ${violations.map((v) => `# - ${v}`).join('\n')}
             <span>AI Coding Assistants & Enclave Security</span>
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-            Using LLMs in Coding & Protecting Person-Level Data
+            Safe Use of Coding Assistants &amp; AI Models Inside Secure Enclaves
           </h1>
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-            A comprehensive guide to using tools like <strong>GitHub Copilot, Cline, Cursor, and OpenAI Codex</strong>{' '}
-            safely inside secure digital enclaves without leaking personal healthcare data (PII/PHI) across external network boundaries.
+            This practical guide explains how engineering and analytics teams can use tools such as <strong>GitHub Copilot, Cline, Cursor, and OpenAI Codex</strong> inside secure data enclaves without sending personal or confidential healthcare data across external networks.
           </p>
 
           {/* Sub-navigation tabs */}

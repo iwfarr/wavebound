@@ -231,7 +231,11 @@ export default function App() {
             />
           )}
 
-          {activeTab === 'sandbox' && <PolicySandbox />}
+          {activeTab === 'sandbox' && (
+            <PolicySandbox
+              onNavigateToSDCHub={() => handleOpenGovernAssure('sdc_hub')}
+            />
+          )}
 
           {activeTab === 'llm-security' && (
             <LLMSecurityEnclave
@@ -321,28 +325,28 @@ export default function App() {
                 onClick={() => setActiveTab('playbook')}
                 className="hover:text-[#005EB8] dark:hover:text-sky-300 font-medium cursor-pointer"
               >
-                PaC Playbook
+                Policy-as-Code Playbook
               </button>
               <span>·</span>
               <button
                 onClick={() => setActiveTab('governance-atlas')}
                 className="hover:text-[#005EB8] dark:hover:text-sky-300 font-medium cursor-pointer"
               >
-                Foundations
+                Foundations Guide
               </button>
               <span>·</span>
               <button
                 onClick={() => setActiveTab('resources')}
                 className="hover:text-[#005EB8] dark:hover:text-sky-300 font-medium cursor-pointer"
               >
-                Further Resources
+                Official Standards
               </button>
               <span>·</span>
               <button
                 onClick={() => setActiveTab('govern-assure')}
                 className="hover:text-[#005EB8] dark:hover:text-sky-300 font-medium cursor-pointer"
               >
-                Simulators &amp; Lab
+                Proposal Review &amp; Lab
               </button>
               <span>·</span>
               <button
@@ -356,16 +360,16 @@ export default function App() {
                 onClick={() => setActiveTab('progress')}
                 className="hover:text-[#005EB8] dark:hover:text-sky-300 font-medium cursor-pointer"
               >
-                Progress &amp; Certs
+                Progress &amp; Certificates
               </button>
             </div>
           </div>
           <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 mt-4 pt-3 border-t border-slate-100 dark:border-slate-800/60 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500">
             <p>
-              Decision-support baseline assisting human review panels (DAAG, REC, Caldicott Guardians).
+              This platform provides automated decision-support baselines to assist human review panels, including Data Access Advisory Groups, Research Ethics Committees, and Caldicott Guardians.
             </p>
             <p className="mt-1 sm:mt-0 font-medium">
-              Note: This platform is a work in progress.
+              Please note that this platform is a work in progress.
             </p>
           </div>
         </footer>

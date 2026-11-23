@@ -145,11 +145,11 @@ ${p.commercialInvolvement}
           </div>
 
           <h1 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
-            Caldicott Principle 8 Transparency &amp; Lineage (Example Register)
+            Public Transparency Register (Caldicott Principle 8 Example)
           </h1>
 
           <p className="text-slate-200 text-sm sm:text-base leading-relaxed">
-            Operationalizes NHS Caldicott Principle 8 across two coordinated perspectives: publishing plain-language lay summaries, public benefit statements, and patient involvement scorecards for non-technical stakeholders, while maintaining an immutable, graph-navigated W3C PROV-O provenance ledger for technical security and audit teams. Note: Case studies and project records below are illustrative examples to help teams model their own registers.
+            This register demonstrates NHS Caldicott Principle 8 from two perspectives: it publishes plain-language lay summaries, public benefit statements, and patient involvement scorecards for non-technical readers, while maintaining an immutable W3C PROV-O provenance record for security and audit teams. Please note that the case studies and project records below are illustrative examples to help teams design their own public registers.
           </p>
 
           {/* DUAL-ANGLE SWITCHER */}

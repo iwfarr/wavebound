@@ -62,7 +62,7 @@ const PRESET_SCENARIOS: ScenarioPreset[] = [
   {
     id: 'scen_multi_site',
     name: 'Multi-Site Population Health Linkage',
-    description: 'Longitudinal linkage of GP primary care and hospital episodes for cardiovascular epidemiology in an air-gapped enclave.',
+    description: 'This scenario links GP primary care records with hospital episode statistics for cardiovascular epidemiology inside a network-isolated enclave.',
     researcherStatus: 'accredited',
     ethicsStatus: 'approved',
     s251Status: 'exempt',
@@ -76,7 +76,7 @@ const PRESET_SCENARIOS: ScenarioPreset[] = [
   {
     id: 'scen_missing_s251',
     name: 'Clinical Microdata without S251 Clearance',
-    description: 'Attempt to access confidential patient records without explicit patient consent or statutory Section 251 CAG authorization.',
+    description: 'This scenario tests an application requesting identifiable patient records without explicit patient consent or Section 251 Confidentiality Advisory Group authorisation.',
     researcherStatus: 'accredited',
     ethicsStatus: 'approved',
     s251Status: 'missing',
@@ -90,7 +90,7 @@ const PRESET_SCENARIOS: ScenarioPreset[] = [
   {
     id: 'scen_small_cell_leak',
     name: 'Rare Disease Table with Small Cell Counts',
-    description: 'Candidate research export containing small cell counts (N = 3) and high top-contributor dominance ratio (86%).',
+    description: 'This scenario tests a proposed research table that contains small cell counts (N = 3) and a high top-contributor dominance ratio (86%).',
     researcherStatus: 'accredited',
     ethicsStatus: 'approved',
     s251Status: 'exempt',
@@ -104,7 +104,7 @@ const PRESET_SCENARIOS: ScenarioPreset[] = [
   {
     id: 'scen_ai_agent_unsponsored',
     name: 'Autonomous AI Agent without Human Sponsor',
-    description: 'Autonomous multi-step SQL querying agent attempting execution on patient microdata without an accredited human researcher sponsor.',
+    description: 'This scenario tests an autonomous SQL querying agent attempting to analyse patient-level data without an accredited human researcher named as sponsor.',
     researcherStatus: 'accredited',
     ethicsStatus: 'approved',
     s251Status: 'exempt',
@@ -560,19 +560,19 @@ sdc:contextualChecks "Verify zero group disclosure & table differencing risk" .`
           <div className="flex flex-wrap items-center gap-2 text-xs">
             <span className="font-semibold text-amber-300 bg-[#07192f] px-2.5 py-0.5 rounded border border-amber-500/40 flex items-center gap-1.5 shadow-xs">
               <Scale className="w-3.5 h-3.5 text-amber-400" />
-              <span>Phase 3: Govern &amp; Assure Operational Workspace</span>
+              <span>Phase 3: Research Proposal Review and Governance Evidence Workspace</span>
             </span>
             <span className="font-mono text-slate-300 bg-[#07192f] px-2.5 py-0.5 rounded border border-cyan-900/60">
-              Caldicott 1–8 · Section 251 CAG · HRA REC · ONS SDC
+              Caldicott Principles 1–8 · Section 251 CAG · HRA REC · Statistical Disclosure Control
             </span>
           </div>
 
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight">
-            Governance Review Aid &amp; Evidence Summary Compiler
+            Check a Research Proposal &amp; Prepare a Governance Evidence Pack
           </h1>
 
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-            A practical workspace to help research teams and Information Governance panels check study proposals against standard UK health data rules (Caldicott Principles, Section 251, REC ethics, and SDC thresholds). It evaluates proposal details against working policy shapes and compiles a standardized evidence summary to help human reviewers spot issues early.
+            This workspace helps research teams and Information Governance panels check whether a study proposal meets UK health data rules, including the Caldicott Principles, NHS Section 251, Research Ethics Committee approval, and Statistical Disclosure Control (SDC) thresholds. It checks proposal details against working policy rules and compiles a structured evidence summary so human reviewers can identify gaps early.
           </p>
 
           <div className="pt-1 flex flex-wrap items-center gap-3 text-sm">
@@ -599,7 +599,7 @@ sdc:contextualChecks "Verify zero group disclosure & table differencing risk" .`
               <span>Are these decision-support summaries or &quot;dossiers&quot; legally mandatory documents?</span>
             </div>
             <p className="text-slate-200 text-sm leading-relaxed">
-              <strong>No.</strong> There is no statutory requirement under UK law to create an automated &quot;compliance dossier&quot;. The actual legally mandated documents are your <strong>Data Protection Impact Assessment (DPIA under UK GDPR Art 35)</strong>, <strong>Data Sharing Agreement (DSA)</strong>, <strong>HRA REC Ethical Approval</strong>, <strong>Section 251 CAG Clearance</strong> (when using confidential patient data without consent), and annual <strong>Data Security &amp; Protection Toolkit (DSPT)</strong> submissions. This evidence summary is simply an operational tool to help Caldicott Guardians and Data Access Committees review applications without tedious manual checklists.
+              <strong>No.</strong> There is no statutory requirement under UK law to create an automated &quot;compliance dossier&quot;. The actual legally mandated documents are your <strong>Data Protection Impact Assessment (DPIA under UK GDPR Art 35)</strong>, <strong>Data Sharing Agreement (DSA)</strong>, <strong>HRA REC Ethical Approval</strong>, <strong>Section 251 CAG Clearance</strong> (when using confidential patient data without consent), and annual <strong>Data Security &amp; Protection Toolkit (DSPT)</strong> submissions. This evidence summary is an operational aid designed to help Caldicott Guardians and Data Access Committees review applications without tedious manual checklists.
             </p>
           </div>
 
@@ -608,19 +608,19 @@ sdc:contextualChecks "Verify zero group disclosure & table differencing risk" .`
             <div className="space-y-1 border-b md:border-b-0 md:border-r border-cyan-900/60 pb-3 md:pb-0 md:pr-4">
               <strong className="text-amber-300 font-semibold flex items-center gap-1.5">
                 <FileCheck2 className="w-4 h-4 text-amber-400 shrink-0" />
-                <span>Standardized Evidence Pack (Session Decision-Support):</span>
+                <span>Standardized Evidence Pack (For Study Review Sessions):</span>
               </strong>
               <p className="text-slate-300 leading-relaxed">
-                Compiled when an accredited researcher requests workspace access or airlock export. Evaluates the specific study protocol against working SHACL and policy rules, producing a standardized evidence summary to assist human DAAG and Caldicott review panels.
+                This pack is compiled when an accredited researcher requests workspace access or airlock export. It checks the specific study proposal against working SHACL and policy rules, producing a standardized evidence summary to assist human Data Access Advisory Groups and Caldicott review panels.
               </p>
             </div>
             <div className="space-y-1">
               <strong className="text-cyan-300 font-semibold flex items-center gap-1.5">
                 <FileText className="w-4 h-4 text-cyan-400 shrink-0" />
-                <span>Governance Charter (Static Framework Baseline):</span>
+                <span>Institutional Governance Charter (Static Framework Baseline):</span>
               </strong>
               <p className="text-slate-300 leading-relaxed">
-                Referenced during <strong>institutional procurement and Trust onboarding</strong>. Sets out the baseline statutory mandates (DEA 2017, UK GDPR, Section 251) and clinical safety standards (DCB0129, DSPT).
+                This charter is referenced during <strong>institutional procurement and NHS Trust onboarding</strong>. It sets out the baseline statutory mandates (Digital Economy Act 2017, UK GDPR, Section 251) and clinical safety standards (DCB0129, DSPT).
               </p>
             </div>
           </div>
@@ -639,7 +639,7 @@ sdc:contextualChecks "Verify zero group disclosure & table differencing risk" .`
             }`}
           >
             <Sliders className="w-3.5 h-3.5 text-cyan-300" />
-            <span>Interactive Protocol Evaluator</span>
+            <span>Check a Study Proposal</span>
           </button>
           <button
             onClick={() => setWorkspaceView('statutory_matrix')}
@@ -650,7 +650,7 @@ sdc:contextualChecks "Verify zero group disclosure & table differencing risk" .`
             }`}
           >
             <Table className="w-3.5 h-3.5 text-cyan-300" />
-            <span>Consolidated Statutory Matrix</span>
+            <span>UK Law &amp; Standards Matrix</span>
           </button>
           <button
             onClick={() => setWorkspaceView('five_safes_pillars')}
@@ -661,7 +661,7 @@ sdc:contextualChecks "Verify zero group disclosure & table differencing risk" .`
             }`}
           >
             <ShieldCheck className="w-3.5 h-3.5 text-cyan-300" />
-            <span>Five Safes Pillar Deep-Dive</span>
+            <span>Explore Five Safes Pillars</span>
           </button>
           <button
             onClick={() => setWorkspaceView('sdc_hub')}
@@ -672,7 +672,7 @@ sdc:contextualChecks "Verify zero group disclosure & table differencing risk" .`
             }`}
           >
             <Calculator className="w-3.5 h-3.5 text-cyan-300" />
-            <span>Quantitative SDC &amp; Airlock Review</span>
+            <span>Statistical Disclosure Control (SDC) &amp; Airlock Review</span>
           </button>
           <button
             onClick={() => setWorkspaceView('transparency_ledger')}
@@ -683,7 +683,7 @@ sdc:contextualChecks "Verify zero group disclosure & table differencing risk" .`
             }`}
           >
             <HeartHandshake className="w-3.5 h-3.5 text-cyan-300" />
-            <span>Caldicott 8 Transparency &amp; PROV-O Ledger</span>
+            <span>Public Transparency Register (Caldicott 8)</span>
           </button>
           <button
             onClick={() => setWorkspaceView('procurement_readiness')}
@@ -694,7 +694,7 @@ sdc:contextualChecks "Verify zero group disclosure & table differencing risk" .`
             }`}
           >
             <Award className="w-3.5 h-3.5 text-cyan-300" />
-            <span>Procurement &amp; SATRE/DSPT Compliance</span>
+            <span>Procurement, SATRE 2.0 &amp; EHDS Readiness</span>
           </button>
           <button
             onClick={() => setWorkspaceView('isms_dea_buildup')}
@@ -705,7 +705,7 @@ sdc:contextualChecks "Verify zero group disclosure & table differencing risk" .`
             }`}
           >
             <Lock className="w-3.5 h-3.5 text-cyan-300" />
-            <span>ISO 27001 ISMS &amp; DEA Build-Up</span>
+            <span>ISO 27001 &amp; Digital Economy Act Build-Up</span>
           </button>
         </div>
 
@@ -776,10 +776,10 @@ sdc:contextualChecks "Verify zero group disclosure & table differencing risk" .`
           <div className="space-y-1 flex-1">
             <div className="flex items-center gap-2 text-sm font-bold text-teal-300">
               <Scale className="w-4 h-4 text-teal-400 shrink-0" />
-              <span>Safe Outputs Check Mode: Principles-Based Triage vs. Strict Rules-Based</span>
+              <span>Safe Outputs Pre-Check Mode: Principles-Based Triage vs. Strict Rules-Based</span>
             </div>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Compare how <strong>k &lt; 10</strong> or <strong>dominance &gt; 80%</strong> behaves under Felix Ritchie&apos;s principles-based triage (flagging human airlock review) versus a rigid automated threshold block. Try the <strong>Rare</strong> preset above to see the difference.
+              This setting provides a quick Safe Outputs pre-check within your study proposal evaluation. Compare how a small cell count (<strong>k &lt; 10</strong>) or high dominance (<strong>&gt; 80%</strong>) is handled under Felix Ritchie&apos;s principles-based triage (which flags outputs for human airlock review) versus a rigid automated block, or open the <strong>Statistical Disclosure Control (SDC) &amp; Airlock Review</strong> tab above for full tabular, regression, and survival-curve checks.
             </p>
           </div>
           <div className="inline-flex p-1 rounded-lg bg-[#07192f] border border-cyan-900/60 shrink-0 self-start lg:self-center">
@@ -1109,7 +1109,7 @@ sdc:contextualChecks "Verify zero group disclosure & table differencing risk" .`
                         className="text-xs font-semibold text-amber-800 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/60 hover:bg-amber-100 px-2.5 py-1 rounded border border-amber-200 dark:border-amber-800 flex items-center gap-1 transition-colors cursor-pointer whitespace-nowrap"
                       >
                         <Calculator className="w-3.5 h-3.5 text-amber-600" />
-                        <span>Launch SDC Simulator</span>
+                        <span>Open Full SDC &amp; Airlock Review</span>
                       </button>
                     )}
                     {gate.gateName.includes('Caldicott Principle 8') && (

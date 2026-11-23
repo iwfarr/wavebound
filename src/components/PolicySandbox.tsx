@@ -9,11 +9,17 @@ import {
   Lock,
   Layers,
   ShieldCheck,
-  Building2
+  Building2,
+  ArrowRight,
+  Info
 } from 'lucide-react';
 import { AIPolicyGenerator } from './AIPolicyGenerator';
 
-export const PolicySandbox: React.FC = () => {
+interface PolicySandboxProps {
+  onNavigateToSDCHub?: () => void;
+}
+
+export const PolicySandbox: React.FC<PolicySandboxProps> = ({ onNavigateToSDCHub }) => {
   const [activeTab, setActiveTab] = useState<'generator' | 'sdc' | 'admission'>('generator');
 
   // SDC Simulator State
@@ -48,20 +54,20 @@ export const PolicySandbox: React.FC = () => {
       {/* Header Banner - Editorial Document Style */}
       <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 sm:p-8 space-y-4 shadow-xs">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-          <div className="space-y-1.5 flex-1">
+          <div className="space-y-2 flex-1">
             <div className="flex items-center gap-2 text-xs font-semibold text-[#005EB8] dark:text-sky-400 uppercase tracking-wider">
               <Cpu className="w-4 h-4 text-[#005EB8] dark:text-sky-400" />
-              <span>Interactive Decision-Support &amp; Policy Baseline Synthesizer</span>
+              <span>Automated Rule Authoring and Live Policy Code Testing</span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-              Policy &amp; SDC Enforcement Sandbox
+              Automated Policy Rule Generator &amp; Live Rule Tester
             </h1>
             <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
-              Synthesize production-grade W3C SHACL shapes and OPA Rego rules from natural language, or test decision-support evaluations in the Quantitative SDC Airlock and Namespaced Admission simulators.
+              Write governance requirements in plain English to generate W3C Shapes Constraint Language (SHACL) shapes and Open Policy Agent (OPA) Rego rules, or test how sample output tables and workspace requests are evaluated in real time. For full Statistical Disclosure Control (SDC) methods and dual-reviewer airlock sign-off, use the Proposal Review &amp; Statistical Disclosure Control workspace instead.
             </p>
           </div>
 
-          <div className="flex bg-slate-100 dark:bg-slate-950 p-1 rounded-xl border border-slate-200 dark:border-slate-800 shrink-0 flex-wrap">
+          <div className="flex bg-slate-100 dark:bg-slate-950 p-1 rounded-xl border border-slate-200 dark:border-slate-800 shrink-0 flex-wrap gap-1">
             <button
               onClick={() => setActiveTab('generator')}
               className={`px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold flex items-center gap-1.5 whitespace-nowrap transition-colors cursor-pointer ${
@@ -71,7 +77,7 @@ export const PolicySandbox: React.FC = () => {
               }`}
             >
               <Sparkles className="w-3.5 h-3.5" />
-              <span>Policy Synthesizer</span>
+              <span>Generate Rules from Plain English</span>
             </button>
             <button
               onClick={() => setActiveTab('sdc')}
@@ -81,7 +87,7 @@ export const PolicySandbox: React.FC = () => {
                   : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200'
               }`}
             >
-              SDC Airlock Evaluator
+              Test Output Table Rules (OPA Rego)
             </button>
             <button
               onClick={() => setActiveTab('admission')}
@@ -91,7 +97,7 @@ export const PolicySandbox: React.FC = () => {
                   : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200'
               }`}
             >
-              Namespaced Admission PDP
+              Test Researcher Workspace Requests
             </button>
           </div>
         </div>
@@ -100,15 +106,34 @@ export const PolicySandbox: React.FC = () => {
       {activeTab === 'generator' && <AIPolicyGenerator />}
 
       {activeTab === 'sdc' && (
-        /* Tab 1: SDC Airlock Simulator */
+        /* Tab 1: Automated Output Table Rule Test Fixture */
+        <div className="space-y-6">
+          <div className="bg-sky-50 dark:bg-sky-950/30 border border-sky-200 dark:border-sky-800 rounded-xl p-4 sm:p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <div className="flex items-start gap-3">
+              <Info className="w-5 h-5 text-[#005EB8] dark:text-sky-400 shrink-0 mt-0.5" />
+              <p className="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                <strong>Why is there a table check here as well as in the Proposal Review workspace?</strong> This tab tests how an automated Open Policy Agent (OPA Rego) rule evaluates a single JSON table payload for minimum cell counts (<span className="font-mono">k &ge; 10</span>) and contributor dominance (<span className="font-mono">&le; 80%</span>) and records a W3C PROV-O audit trail. If you need full Statistical Disclosure Control (SDC) methods—such as secondary suppression, regression degrees of freedom, Statbarn guidance, or two-person airlock review—open the dedicated Statistical Disclosure Control workspace.
+              </p>
+            </div>
+            {onNavigateToSDCHub && (
+              <button
+                onClick={onNavigateToSDCHub}
+                className="px-4 py-2.5 rounded-lg bg-[#005EB8] hover:bg-[#0c2340] text-white text-xs sm:text-sm font-semibold flex items-center gap-1.5 shrink-0 transition-colors cursor-pointer whitespace-nowrap self-start lg:self-center"
+              >
+                <span>Open Full SDC &amp; Airlock Workspace</span>
+                <ArrowRight className="w-4 h-4" />
+              </button>
+            )}
+          </div>
+
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Table Editor */}
           <div className="lg:col-span-7 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 space-y-5 shadow-xs">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-              <div>
-                <h3 className="font-bold text-slate-900 dark:text-white text-lg">Candidate Research Output Table</h3>
-                <p className="text-sm text-slate-500 dark:text-slate-400">
-                  Simulate aggregate figures submitted for human airlock panel review prior to export outside the SDE/TRE safe setting.
+              <div className="space-y-1">
+                <h3 className="font-bold text-slate-900 dark:text-white text-lg">Sample Research Output Table for Automated Rule Testing</h3>
+                <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                  Edit the aggregate figures below to test how automated Open Policy Agent rules flag small cell counts and high contributor dominance before human airlock review.
                 </p>
               </div>
               <button
@@ -245,14 +270,14 @@ export const PolicySandbox: React.FC = () => {
                 </div>
                 <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
                   {passesPrimarySuppression
-                    ? 'All observed cells have >= 10 individuals satisfying statutory threshold.'
-                    : `VIOLATION: Found cell with count ${minObservedCell} (< 10). Primary cell suppression required.`}
+                    ? 'Every observed cell contains at least 10 individuals, which satisfies the primary threshold.'
+                    : `Threshold flag: At least one cell contains ${minObservedCell} individuals (fewer than 10), so primary suppression or human context review is required.`}
                 </p>
               </div>
 
               <div className="p-3.5 bg-slate-50 dark:bg-slate-950 rounded-lg border border-slate-200 dark:border-slate-800 space-y-1">
                 <div className="flex justify-between items-center">
-                  <span className="text-slate-600 dark:text-slate-400 font-medium">Dominance Ratio (k% &le; 80%):</span>
+                  <span className="text-slate-600 dark:text-slate-400 font-medium">Top-Contributor Dominance (&le; 80%):</span>
                   <span
                     className={`font-mono font-bold tabular-nums ${
                       passesDominance ? 'text-[#047857] dark:text-emerald-400' : 'text-red-600 dark:text-red-400'
@@ -263,8 +288,8 @@ export const PolicySandbox: React.FC = () => {
                 </div>
                 <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
                   {passesDominance
-                    ? 'Top contributor represents <= 80% of aggregate sum.'
-                    : `VIOLATION: Top contributor represents ${(dominanceRatio * 100).toFixed(1)}% (> 80%). Secondary suppression required.`}
+                    ? 'No single contributor accounts for more than 80% of the aggregate total.'
+                    : `Threshold flag: The largest contributor accounts for ${(dominanceRatio * 100).toFixed(1)}% (above 80%), so secondary suppression or dominance review is required.`}
                 </p>
               </div>
             </div>
@@ -272,7 +297,7 @@ export const PolicySandbox: React.FC = () => {
             {/* Generated W3C PROV-O Triple preview */}
             <div className="space-y-1.5">
               <span className="text-xs font-mono text-slate-600 dark:text-slate-400 uppercase tracking-wider block">
-                Emitted W3C PROV-O Audit Triple (Dossier Evidence)
+                Generated W3C PROV-O Audit Record (Evidence Trail)
               </span>
               <pre className="p-3.5 bg-slate-950 border border-slate-800 rounded-lg text-xs font-mono text-cyan-300 overflow-x-auto leading-relaxed">
                 <code>{`tre:AirlockReview_${Date.now().toString(36)} a prov:Activity ;
@@ -284,6 +309,7 @@ export const PolicySandbox: React.FC = () => {
             </div>
           </div>
         </div>
+        </div>
       )}
 
       {activeTab === 'admission' && (
@@ -291,22 +317,22 @@ export const PolicySandbox: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Controls */}
           <div className="lg:col-span-7 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 space-y-5 shadow-xs">
-            <div>
-              <h3 className="font-bold text-slate-900 dark:text-white text-lg">Namespaced Admission Session Attributes</h3>
-              <p className="text-sm text-slate-500 dark:text-slate-400">
-                Configure attributes for an incoming research Jupyter / compute pod provisioning request within a restricted namespace.
+            <div className="space-y-1">
+              <h3 className="font-bold text-slate-900 dark:text-white text-lg">Test Attributes for a Researcher Workspace Request</h3>
+              <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                Adjust the four conditions below to see how an Open Policy Agent admission controller evaluates a request to start a research computing session inside an isolated namespace.
               </p>
             </div>
 
             <div className="space-y-3.5">
-              <div className="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
+              <div className="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 flex items-center justify-between gap-4">
                 <div>
                   <div className="text-sm font-semibold text-slate-900 dark:text-slate-200">Researcher Accreditation</div>
-                  <div className="text-xs text-slate-500 dark:text-slate-400">Verified institutional identity &amp; DEA / ONS registry status</div>
+                  <div className="text-xs text-slate-500 dark:text-slate-400">The researcher holds verified institutional identity and active Digital Economy Act or ONS Approved Researcher status.</div>
                 </div>
                 <button
                   onClick={() => setAccredited(!accredited)}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer ${
+                  className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer shrink-0 ${
                     accredited
                       ? 'bg-[#047857] text-white'
                       : 'bg-red-100 dark:bg-red-950/50 text-red-700 dark:text-red-300 border border-red-300 dark:border-red-500/40'
@@ -316,14 +342,14 @@ export const PolicySandbox: React.FC = () => {
                 </button>
               </div>
 
-              <div className="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
+              <div className="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 flex items-center justify-between gap-4">
                 <div>
                   <div className="text-sm font-semibold text-slate-900 dark:text-slate-200">Information Governance (IG) Training</div>
-                  <div className="text-xs text-slate-500 dark:text-slate-400">Must be within annual statutory certification validity</div>
+                  <div className="text-xs text-slate-500 dark:text-slate-400">Annual NHS Information Governance and data security training must be current and unexpired.</div>
                 </div>
                 <button
                   onClick={() => setIgTrainingValid(!igTrainingValid)}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer ${
+                  className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer shrink-0 ${
                     igTrainingValid
                       ? 'bg-[#047857] text-white'
                       : 'bg-red-100 dark:bg-red-950/50 text-red-700 dark:text-red-300 border border-red-300 dark:border-red-500/40'
@@ -333,14 +359,14 @@ export const PolicySandbox: React.FC = () => {
                 </button>
               </div>
 
-              <div className="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
+              <div className="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 flex items-center justify-between gap-4">
                 <div>
-                  <div className="text-sm font-semibold text-slate-900 dark:text-slate-200">NHS Ethics / CAG Approval</div>
-                  <div className="text-xs text-slate-500 dark:text-slate-400">Active project approval or Section 251 statutory exemption</div>
+                  <div className="text-sm font-semibold text-slate-900 dark:text-slate-200">NHS Research Ethics &amp; Section 251 Approval</div>
+                  <div className="text-xs text-slate-500 dark:text-slate-400">The study holds active Research Ethics Committee approval and, where required, Section 251 Confidentiality Advisory Group support.</div>
                 </div>
                 <button
                   onClick={() => setEthicsApproved(!ethicsApproved)}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer ${
+                  className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer shrink-0 ${
                     ethicsApproved
                       ? 'bg-[#047857] text-white'
                       : 'bg-red-100 dark:bg-red-950/50 text-red-700 dark:text-red-300 border border-red-300 dark:border-red-500/40'
@@ -350,14 +376,14 @@ export const PolicySandbox: React.FC = () => {
                 </button>
               </div>
 
-              <div className="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 flex items-center justify-between">
+              <div className="p-3.5 rounded-lg bg-slate-50 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 flex items-center justify-between gap-4">
                 <div>
-                  <div className="text-sm font-semibold text-slate-900 dark:text-slate-200">Safe Setting Egress Locked</div>
-                  <div className="text-xs text-slate-500 dark:text-slate-400">Hardened cloud setting with outbound internet severed; internal package mirrors only</div>
+                  <div className="text-sm font-semibold text-slate-900 dark:text-slate-200">Safe Setting Network Isolation</div>
+                  <div className="text-xs text-slate-500 dark:text-slate-400">Outbound public internet access is blocked so compute sessions can only reach approved internal software mirrors.</div>
                 </div>
                 <button
                   onClick={() => setEgressBlocked(!egressBlocked)}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer ${
+                  className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer shrink-0 ${
                     egressBlocked
                       ? 'bg-[#047857] text-white'
                       : 'bg-amber-100 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-500/40'
@@ -373,9 +399,9 @@ export const PolicySandbox: React.FC = () => {
           <div className="lg:col-span-5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 space-y-6 shadow-xs">
             <div className="space-y-1">
               <span className="text-xs font-semibold uppercase tracking-wider text-[#005EB8] dark:text-sky-400 font-mono">
-                Namespaced Admission Controller (Audit &amp; Alert)
+                Automated Workspace Admission Decision Point
               </span>
-              <h3 className="text-lg font-bold text-slate-900 dark:text-white">OPA Admission Review</h3>
+              <h3 className="text-lg font-bold text-slate-900 dark:text-white">Live Open Policy Agent Admission Result</h3>
             </div>
 
             <div
@@ -392,7 +418,7 @@ export const PolicySandbox: React.FC = () => {
               )}
               <div className="space-y-1">
                 <div className="text-base font-bold">
-                  {admissionAllowed ? 'ADMISSION AUTHORIZED' : 'ADMISSION REJECTED (INSUFFICIENT CLEARANCE)'}
+                  {admissionAllowed ? 'WORKSPACE REQUEST AUTHORIZED' : 'WORKSPACE REQUEST BLOCKED (MISSING CLEARANCE)'}
                 </div>
                 <div className="text-xs font-mono text-slate-600 dark:text-slate-300">
                   `package tre.authz: allow = {admissionAllowed ? 'true' : 'false'}`
@@ -401,17 +427,17 @@ export const PolicySandbox: React.FC = () => {
             </div>
 
             <div className="space-y-2.5 text-sm">
-              <div className="font-semibold text-slate-800 dark:text-slate-200">SHACL Governance Shape Conformance:</div>
+              <div className="font-semibold text-slate-800 dark:text-slate-200">SHACL Governance Rule Validation:</div>
               {admissionAllowed ? (
                 <div className="p-3.5 bg-emerald-50 dark:bg-emerald-950/20 border border-emerald-200 dark:border-emerald-800/40 rounded-lg text-[#047857] dark:text-emerald-300 font-medium leading-relaxed">
-                  Conforms = True. No violations detected against high-level IG shapes (`access-shapes.ttl`). Standardized evidence pack ready for audit.
+                  All required governance checks pass (`Conforms = True`). No violations were found against `access-shapes.ttl`, and the session record is ready for the audit log.
                 </div>
               ) : (
                 <ul className="space-y-1.5 font-mono text-xs text-red-700 dark:text-red-300 bg-red-50 dark:bg-red-950/20 p-3.5 rounded-lg border border-red-200 dark:border-red-800/40">
-                  {!accredited && <li>• Discrepancy: sh:minCount 1 on tre:hasAccreditedResearcher</li>}
-                  {!igTrainingValid && <li>• Discrepancy: tre:hasValidIGCertification is false / expired</li>}
-                  {!ethicsApproved && <li>• Discrepancy: sh:hasValue true on tre:hasEthicsApproval</li>}
-                  {!egressBlocked && <li>• Discrepancy: tre:enclaveEgressBlocked is false</li>}
+                  {!accredited && <li>• Discrepancy: `tre:hasAccreditedResearcher` does not meet `sh:minCount 1`.</li>}
+                  {!igTrainingValid && <li>• Discrepancy: `tre:hasValidIGCertification` is false or expired.</li>}
+                  {!ethicsApproved && <li>• Discrepancy: `tre:hasEthicsApproval` is not true.</li>}
+                  {!egressBlocked && <li>• Discrepancy: `tre:enclaveEgressBlocked` is false.</li>}
                 </ul>
               )}
             </div>

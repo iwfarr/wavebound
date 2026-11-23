@@ -1216,11 +1216,11 @@ export const IGQuickGuide: React.FC<IGQuickGuideProps> = ({
             </div>
 
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight text-balance">
-              Foundations: Information Governance &amp; Statutory Desk Reference
+              Foundations: Plain-English Governance Desk Reference
             </h1>
 
             <p className="text-slate-200 text-sm sm:text-base leading-relaxed">
-              A clear, jargon-free starting point for Caldicott Guardians, Data Protection Officers, ethics committees, clinical researchers, and interested members of the public—explaining how legal safeguards, the Five Safes, and Statbarn output checks keep data secure.
+              This plain-English guide is written for Caldicott Guardians, Data Protection Officers, research ethics committees, clinical researchers, and interested members of the public. It explains how UK legal safeguards, the Five Safes framework, and Statbarn output checks work together to keep patient data secure.
             </p>
 
             <div className="pt-1 flex flex-wrap items-center gap-3 text-xs sm:text-sm">
@@ -1230,7 +1230,7 @@ export const IGQuickGuide: React.FC<IGQuickGuideProps> = ({
                   className="px-4 py-2.5 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold flex items-center gap-2 shadow-md shadow-teal-500/20 transition-colors cursor-pointer"
                 >
                   <Scale className="w-4 h-4 text-slate-950" />
-                  <span>Open Scenario Evaluator &amp; Assurance Engine</span>
+                  <span>Check a Study Proposal &amp; Prepare Evidence</span>
                 </button>
               )}
               {onNavigateToResources && (
@@ -1239,7 +1239,7 @@ export const IGQuickGuide: React.FC<IGQuickGuideProps> = ({
                   className="px-4 py-2.5 rounded-xl bg-[#07192f] hover:bg-[#123154] text-cyan-200 border border-cyan-500/40 font-semibold flex items-center gap-2 transition-colors cursor-pointer"
                 >
                   <BookOpen className="w-4 h-4 text-cyan-400" />
-                  <span>Browse Further Resources</span>
+                  <span>Browse Official UK &amp; EU Standards</span>
                 </button>
               )}
             </div>

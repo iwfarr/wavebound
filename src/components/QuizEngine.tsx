@@ -305,11 +305,10 @@ export const QuizEngine: React.FC<QuizEngineProps> = ({
               <span>Interactive Technical Verification</span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-              Wavebound Quiz
+              Knowledge Assessment &amp; Practice Quiz
             </h1>
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-              Challenge yourself on Five Safes governance, ISO/IEC 27001:2022 ISMS &amp; DEA 2017 accreditation, SHACL closed-world validation,
-              quantitative SDC math (<span className="font-mono text-cyan-300 font-semibold">k &ge; 10</span>), OPA Rego compilation, and clinical safety standards (ISO 42001, DCB0129/0160).
+              Test your understanding of Five Safes governance, ISO/IEC 27001:2022 and Digital Economy Act 2017 accreditation, closed-world SHACL validation, Statistical Disclosure Control (<span className="font-mono text-cyan-300 font-semibold">k &ge; 10</span>), Open Policy Agent Rego rules, and NHS clinical safety standards (ISO 42001 and DCB0129/0160).
             </p>
           </div>
 

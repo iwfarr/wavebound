@@ -458,13 +458,13 @@ ${n.data.rdfClassSnippet || n.data.shaclSnippet || `# Class: ${n.data.label}\n${
           <div className="space-y-1.5 flex-1">
             <div className="flex items-center gap-2 text-xs font-semibold text-cyan-300">
               <Layers className="w-4 h-4 text-teal-400" />
-              <span>Graph 2 of 3 · Technical Architecture &amp; Rule Compiler Map</span>
+              <span>Diagram 2 of 3 · Technical Architecture and Rule Traceability Map</span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-              Ontology Topology Graph: Legal Rules to SHACL &amp; Rego
+              Interactive Rule &amp; Legal Traceability Map
             </h1>
             <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-              See how statutory duties turn into machine-checked rules and verifiable audit records. Looking for step-by-step approval workflows or term definitions instead? Jump directly to the <strong className="text-white">Foundations 10-Stage Process Schematic</strong> or <strong className="text-white">Glossary Concept Map</strong>.
+              This interactive diagram shows how UK statutory duties turn into machine-checked W3C SHACL shapes, Open Policy Agent Rego rules, and verifiable audit records. If you are looking for step-by-step approval workflows or plain-English definitions instead, you can open the <strong className="text-white">Foundations 10-Stage Process Diagram</strong> or the <strong className="text-white">Glossary Relationship Map</strong>.
             </p>
           </div>
 
@@ -473,29 +473,29 @@ ${n.data.rdfClassSnippet || n.data.shaclSnippet || `# Class: ${n.data.label}\n${
               <button
                 onClick={onNavigateToAtlas}
                 className="px-3.5 py-2 rounded-xl bg-slate-900/90 hover:bg-[#0F294A] text-emerald-300 border border-emerald-500/30 text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer"
-                title="Switch to Graph 1 of 3: End-to-End Human Governance Process Schematic"
+                title="Switch to Diagram 1 of 3: End-to-End Human Governance Process Schematic"
               >
                 <HeartHandshake className="w-3.5 h-3.5" />
-                <span>10-Stage Workflow Graph</span>
+                <span>10-Stage Workflow Diagram</span>
               </button>
             )}
             {onNavigateToGlossaryGraph && (
               <button
                 onClick={onNavigateToGlossaryGraph}
                 className="px-3.5 py-2 rounded-xl bg-slate-900/90 hover:bg-[#0F294A] text-slate-200 border border-slate-700 text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer"
-                title="Switch to Graph 3 of 3: Glossary Terminology Cluster Network"
+                title="Switch to Diagram 3 of 3: Glossary Terminology Cluster Map"
               >
                 <BookOpen className="w-3.5 h-3.5" />
-                <span>Glossary Cluster Map</span>
+                <span>Glossary Relationship Map</span>
               </button>
             )}
             <button
               onClick={handleExportLensTTL}
               className="px-3.5 py-2 rounded-xl bg-[#0F294A] hover:bg-[#005EB8] text-cyan-200 border border-cyan-500/30 text-xs font-semibold flex items-center gap-2 transition-all shadow-md cursor-pointer"
-              title="Download Turtle RDF ontology for current lens"
+              title="Download Turtle RDF ontology for the current view"
             >
               <Download className="w-4 h-4 text-cyan-400" />
-              <span>Export Lens (.ttl)</span>
+              <span>Export View (.ttl)</span>
             </button>
             {onNavigateToSandbox && (
               <button
@@ -503,7 +503,7 @@ ${n.data.rdfClassSnippet || n.data.shaclSnippet || `# Class: ${n.data.label}\n${
                 className="px-3.5 py-2 rounded-xl bg-teal-600 hover:bg-teal-500 text-slate-950 font-bold text-xs flex items-center gap-2 transition-all shadow-md shadow-teal-500/20 cursor-pointer"
               >
                 <Cpu className="w-4 h-4" />
-                <span>Open Policy Sandbox</span>
+                <span>Open Rule Generator &amp; Tester</span>
               </button>
             )}
           </div>
